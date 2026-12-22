@@ -701,7 +701,12 @@ export async function mountWorld({ container, onDiscover = () => {}, onHint = ()
       const py = bounds.top + (-projected.y * 0.5 + 0.5) * bounds.height;
       left = Math.min(left, px); right = Math.max(right, px); top = Math.min(top, py); bottom = Math.max(bottom, py);
     }
-    return { left, top, width: right - left, height: bottom - top };
+    // The screen curves away in the middle, so its lower edge sits higher there: by this much.
+    const middle = Math.min(...[box.min.z, box.max.z].map(z => {
+      projected.set((box.min.x + box.max.x) / 2, box.min.y, z).project(camera);
+      return bounds.top + (-projected.y * 0.5 + 0.5) * bounds.height;
+    }));
+    return { left, top, width: right - left, height: bottom - top, lip: bottom - middle };
   }
 
   function updateNearby() {

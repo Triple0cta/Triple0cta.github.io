@@ -225,6 +225,7 @@ function pinComputer() {
   const grow = (from, to) => `${from + (to - from) * full}px`;
   Object.assign(style, { position: 'fixed', margin: '0', left: grow(rect.left, 0), top: grow(rect.top, 0), width: grow(rect.width, window.innerWidth), height: grow(rect.height, window.innerHeight), maxWidth: 'none' });
   // Until it leaves the monitor, the real screen shows through behind the icons.
+  style.setProperty('--lip', `${rect.lip}px`);
   style.setProperty('--wallpaper', Math.min(full * 4, 1));
 }
 function zoomComputer(to) {

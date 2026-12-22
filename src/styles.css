@@ -190,7 +190,14 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 .computer-desktop{min-height:0}
 .computer-icons{min-height:0;overflow-y:auto}
 .computer-icon{color:var(--hud-cream);min-width:0}
-.computer-icon>span:first-child{color:var(--hud-ink)}
+/* The colours of the squares in the monitor's picture, in the same order. */
+.computer-icon{--tile:#ffd042}
+.computer-icon:nth-child(2){--tile:#fffbe2}
+.computer-icon:nth-child(3){--tile:#f55f73}
+.computer-icon:nth-child(4){--tile:#62c3c0}
+.computer-icon:nth-child(5){--tile:#ff9247}
+.computer-icon:nth-child(6){--tile:#a98fe0}
+.computer-icon>span:first-child,.computer-icon:hover>span:first-child,.computer-icon:focus-visible>span:first-child{color:var(--hud-ink);background:var(--tile)}
 .computer-icon-label{padding:2px 8px;border-radius:6px;background:#211c16cc}
 .computer-zoom{display:none;right:36px;font-size:24px;line-height:1}
 .computer.is-pinned{padding:0;border:0;border-radius:0;background:none}
@@ -199,11 +206,25 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 .is-pinned .computer-zoom{display:block;right:62px}
 .computer:has(.computer-window) .computer-zoom{display:none}
 .is-pinned .computer-titlebar{padding-right:64px}
-.is-pinned:not(.is-full) .computer-taskbar{display:none}
+/* Wider screens get a dock over those squares. It stands on the curved screen's lower edge, and above the taskbar at full size. */
 @media(min-width:541px){
-.computer-icons{grid-template-columns:repeat(6,minmax(0,1fr));gap:0;align-content:center;width:100%;max-width:1100px;margin:auto;padding:22cqh 3cqw 0}
-.computer-icon{gap:max(4px,2cqh);font-size:clamp(10px,1.5cqw,15px);letter-spacing:0}
-.computer-icon>span:first-child{width:clamp(40px,min(10cqw,28cqh),92px);height:clamp(40px,min(10cqw,28cqh),92px);font-size:clamp(18px,3.4cqw,34px)}
+.computer-desktop{--tile-size:clamp(32px,4.4cqw,72px);--tile-large:clamp(50px,min(9cqw,30cqh),120px)}
+.computer-taskbar{position:absolute;inset:auto 0 0;height:44px;opacity:var(--wallpaper,1);pointer-events:none}
+.computer-icons{position:absolute;left:50%;bottom:calc((var(--lip,0px) + 1.6cqh)*(1 - var(--wallpaper,1)) + 58px*var(--wallpaper,1));transform:translateX(-50%);display:flex;align-items:flex-end;gap:0;width:max-content;height:calc(var(--tile-size) + 12px);padding:0 6px;overflow:visible;background:var(--hud-ink);border-radius:12px}
+.computer-icon{position:relative;display:block;width:calc((var(--tile-size) + var(--tile-large))/2);height:100%;font-size:15px;letter-spacing:0}
+.computer-icon:focus-visible{outline-offset:-2px}
+/* Each icon keeps its place and only the picture grows, up to its neighbours' edges: nothing moves away from the mouse. */
+.computer-icon>span:first-child{position:absolute;left:50%;bottom:6px;width:var(--size,var(--tile-size));height:var(--size,var(--tile-size));font-size:calc(var(--size,var(--tile-size))*.42);border-width:2px;border-radius:22%;box-shadow:none;pointer-events:none}
+.computer-icon>span:first-child,.computer-icon:hover>span:first-child,.computer-icon:focus-visible>span:first-child{transform:translateX(-50%)}
+.computer-icon:is(:hover,:focus-visible){--size:var(--tile-large);z-index:1}
+.computer-icon:is(:hover,:focus-visible)::before{content:'';position:absolute;inset:auto 0 0;height:calc(var(--tile-large) + 6px)}
+.computer-icon-label{position:absolute;left:50%;bottom:calc(var(--tile-large) + 12px);transform:translate(-50%,6px);white-space:nowrap;background:var(--hud-ink);opacity:0;pointer-events:none}
+.computer-icon:is(:hover,:focus-visible) .computer-icon-label{opacity:1;transform:translate(-50%,0)}
+}
+@media(min-width:541px) and (hover:none){.computer-desktop{--tile-size:clamp(44px,4.4cqw,72px)}}
+@media(min-width:541px) and (prefers-reduced-motion:no-preference){
+.computer-icon>span:first-child{transition:width .28s cubic-bezier(.3,1.5,.5,1),height .28s cubic-bezier(.3,1.5,.5,1),font-size .28s cubic-bezier(.3,1.5,.5,1)}
+.computer-icon-label{transition:opacity .18s,transform .18s}
 }
 .draft-tag{display:inline-block;margin-right:6px;padding:3px 8px;background:#9a3b1f;color:#fff;border-radius:3px;font:700 12px/1.3 var(--body);letter-spacing:.5px;text-transform:uppercase}
 .article-body .tldr{margin:0 0 28px;padding:18px 22px;background:#ffe695;border:1.5px solid var(--ink);border-radius:4px;box-shadow:3px 3px 0 var(--ink)}.article-body .tldr :is(h2,h3){margin:0 0 8px;font-size:18px}.article-body .tldr ul{margin:0;padding-left:20px}.article-body .tldr li+li{margin-top:6px}
