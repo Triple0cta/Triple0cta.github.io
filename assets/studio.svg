@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" fill="none">
+<defs>
+ <pattern id="floor" width="100" height="48" patternUnits="userSpaceOnUse" patternTransform="skewY(-5)"><path d="M0 0h100v48H0zM48 0v24M0 24h100M78 24v24" stroke="#c5b79e" stroke-width="1" opacity=".4"/></pattern>
+ <pattern id="rug" width="13" height="13" patternUnits="userSpaceOnUse"><path d="M0 0h13v13" stroke="#616c63" opacity=".3" stroke-width="2"/></pattern>
+ <g id="plant" stroke="#28291f" stroke-width="2.5" stroke-linejoin="round"><path d="M-15-15Q-42-55-24-64-8-52-7-25M-7-20Q-9-72 9-77 23-64-3-19M0-17Q22-61 34-45 38-31 5-11" fill="#7e9b69"/><path d="M-8-13v-39M-5-15 8-57M-1-14 26-39"/><path d="m-20-15 5 32q14 9 29 0l5-32z" fill="#ca7855"/><path d="M-23-20h45v9h-45z" fill="#e49468"/><path d="m-9-7 2 23M6-7 1 25" opacity=".3"/></g>
+ <g id="book" stroke="#28291f" stroke-width="2.3"><path d="M0 0h12v48H0z" fill="#d5a77e"/><path d="M3 8h6M3 38h6"/></g>
+ <g id="coffee" stroke="#28291f" stroke-width="2.5"><ellipse cy="8" rx="19" ry="7" fill="#f9edcd"/><path d="M11-8q17-1 11 12-3 4-10 1" fill="#ffd444"/><path d="M-13-12h27v15q-1 11-13 11T-13 3z" fill="#f9e8b1"/><ellipse cy="-12" rx="13" ry="5" fill="#705743"/><path d="M-5-20q-6-6 1-11M5-21q-6-6 1-11" stroke-linecap="round"/></g>
+ <g id="stool" stroke="#28291f" stroke-width="3"><path d="m-16 0-5 32m35-32 5 32M-17 20h34"/><ellipse rx="25" ry="12" fill="#d39a6e"/></g>
+</defs>
+<!-- Paper, floor and architectural shell -->
+<path d="M66 153 633 74 948 186 923 446 343 532 54 409Z" fill="#302e24" opacity=".12"/>
+<path d="M53 120 632 39 951 158 930 420 348 510 53 393Z" fill="#e9ddc2" stroke="#28291f" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M54 240 631 161 937 266 929 420 348 509 53 392Z" fill="url(#floor)"/>
+<path d="M53 120 632 39 631 167 53 249Z" fill="#f9eed5" stroke="#28291f" stroke-width="3"/>
+<path d="m632 39 319 119-9 126-311-117Z" fill="#e9d5af" stroke="#28291f" stroke-width="3"/>
+<path d="M53 119 633 36 954 157l-3 10-320-119-578 82z" fill="#ffdc63" stroke="#28291f" stroke-width="3"/>
+<path d="m54 249 577-82 309 118M54 259l577-81 308 119" stroke="#a99b7c" stroke-width="2"/>
+<!-- Windows and curtains -->
+<path d="m116 135 138-19v99l-138 20Z" fill="#a8c5d0" stroke="#28291f" stroke-width="3"/>
+<path d="m127 143 115-16v77l-115 16Z" fill="#cfe2e0" stroke="#28291f" stroke-width="2"/>
+<path d="m185 135 0 78M127 181l115-16" stroke="#28291f" stroke-width="4"/>
+<path d="m133 197 18-36 23-4-19 37M194 193l23-47 17-2-23 46" fill="#f5f4db" opacity=".65"/>
+<path d="m108 134 5 82 17-5-3-81m117-17-2 82 20 6-3-90" fill="#e3ad6d" stroke="#28291f" stroke-width="2.5"/>
+<path d="m106 130 155-22M107 236l154-23 7 8-158 23Z" fill="#e1b381" stroke="#28291f" stroke-width="3"/>
+<!-- Wall clock -->
+<ellipse cx="304" cy="142" rx="25" ry="28" fill="#ffcf36" stroke="#28291f" stroke-width="3"/>
+<ellipse cx="304" cy="142" rx="19" ry="22" fill="#faf5e5" stroke="#28291f" stroke-width="2"/>
+<path d="M304 125v17l11 7" stroke="#28291f" stroke-width="2.5" stroke-linecap="round"/>
+<!-- pinboard -->
+<path d="m382 104 192-27v104l-192 28Z" fill="#ae7656" stroke="#28291f" stroke-width="3"/>
+<path d="m389 110 178-25v89l-178 26Z" fill="#d9bc8a" stroke="#28291f" stroke-width="2"/>
+<path d="m405 126 44-7v39l-44 7z" fill="#fff6d9" stroke="#28291f" stroke-width="1.5"/>
+<path d="m465 100 54-5 4 34-53 8z" fill="#ffda49" stroke="#28291f" stroke-width="1.5"/>
+<path d="m485 145 46-6v31l-46 5z" fill="#b7c5aa" stroke="#28291f" stroke-width="1.5"/>
+<path d="m535 114 23-3v25l-23 4z" fill="#d99d88" stroke="#28291f" stroke-width="1.5"/>
+<path d="m411 138 24-3m-24 9 30-4m-27 9 16-3m57-35 23-3m-15 48 19-2" stroke="#28291f" stroke-width="2"/>
+<path d="m450 148 23 5m-14-22 15-10" stroke="#b55235" stroke-width="2" stroke-dasharray="4 3"/>
+<circle cx="427" cy="126" r="3" fill="#a4523c"/><circle cx="492" cy="105" r="3" fill="#a4523c"/>
+<!-- desk & screen, left office -->
+<g stroke="#28291f" stroke-width="3" stroke-linejoin="round">
+<path d="m131 282-1 78 14 6 4-74m166-27-1 77 13 3 9-85" fill="#a67a55"/>
+<path d="m119 258 165-24 63 36-167 30-61-30Z" fill="#c28f60"/>
+<path d="m119 256 165-24 63 34-167 28Z" fill="#e6b981"/>
+<path d="m278 289-1 62 44-8 1-64Z" fill="#e8ba7c"/>
+<path d="m283 306 32-5m-32 24 31-5m-18-10 7-1m-6 23 7-1"/>
+<path d="m179 195 94-14v62l-94 14z" fill="#424d4a"/>
+<path d="m185 201 82-12v48l-82 13z" fill="#a8c8ca" stroke-width="2"/>
+<path d="m215 250 0 14-17 5 49-8-15-3v-11" fill="#686f65"/>
+<path d="m192 218 19-3v23l-19 3z" fill="#faf1d3" stroke-width="1.5"/>
+<path d="m219 217 38-5m-38 12 29-4m-29 12 23-3" stroke-width="2"/>
+<path d="m186 275 60-10 18 10-59 10Z" fill="#eee5cb" stroke-width="2"/>
+<path d="m202 274 36-5m-28 11 30-5" stroke-width="1.2"/>
+<path d="m286 250 30-5-1 20-29 4z" fill="#f9f2db" stroke-width="1.5"/>
+<path d="m291 252 18-2m-18 7 13-2m-13 7 16-2" stroke-width="1"/>
+<!-- desk lamp -->
+<ellipse cx="154" cy="259" rx="15" ry="4" fill="#ffcf36"/>
+<path d="M154 257v-41l18-17" stroke-width="4"/>
+<path d="m165 190 11 1 11 20-30-3Z" fill="#ffcf36"/>
+<!-- office chair -->
+<path d="m224 328-2 39m-1-2-24 7m24-7 23 11m-23-11-2 14" stroke-width="4"/>
+<path d="m194 317 43-6 15 14-40 8Z" fill="#d29a70"/>
+<path d="m194 285 40-5q9 0 8 9l-4 26-37 7q-8-17-7-37Z" fill="#86a1a1"/>
+<path d="m202 292 31-4m-32 15 30-4" stroke-width="1.5"/>
+</g>
+<!-- Workshop table with notebook, tools and model -->
+<g stroke="#28291f" stroke-width="3" stroke-linejoin="round">
+<path d="m425 238-6 89m112-104 6 88m-116-12 113-15" fill="none" stroke-width="6"/>
+<path d="m393 215 118-19 57 30-119 20-56-21Z" fill="#bb7954"/>
+<path d="m393 211 118-19 57 30-119 21Z" fill="#ecc58c"/>
+<path d="m440 205 41-6 25 15-41 7Z" fill="#fff7df" stroke-width="1.5"/>
+<path d="m449 207 23-4m-17 9 22-3" stroke-width="1.5"/>
+<path d="m517 192 23-3v22l-23 4Z" fill="#98aaa0"/>
+<path d="m521 192-3-23m9 22 4-26m3 25 8-20" stroke-width="3"/>
+<path d="m405 211 17-3" stroke="#be6c43" stroke-width="5"/>
+</g>
+<use href="#stool" transform="translate(469 299) scale(.85)"/>
+<!-- hanging pendant -->
+<path d="M495 0v55" stroke="#28291f" stroke-width="3"/>
+<path d="M467 76q3-26 28-26t28 26Z" fill="#ffce37" stroke="#28291f" stroke-width="3"/>
+<ellipse cx="495" cy="77" rx="28" ry="5" fill="#f8f0d5" stroke="#28291f" stroke-width="2"/>
+<!-- library shelf -->
+<g stroke="#28291f" stroke-width="3" stroke-linejoin="round">
+<path d="m724 126 136 49-5 129-138-50Z" fill="#a86e4c"/>
+<path d="m735 141 112 39-4 109-115-41Z" fill="#d4ac78"/>
+<path d="m731 185 113 40v9l-114-41zm-2 46 114 39v9l-114-40z" fill="#e5bc86"/>
+</g>
+<g transform="matrix(.8 .28 0 .8 742 143)"><use href="#book"/><use href="#book" x="17"/><use href="#book" x="34"/><path d="M50 0h15v48H50z" fill="#7e9b96" stroke="#28291f" stroke-width="2"/><path d="m72 5 13-3 10 43-13 3Z" fill="#e4bd3e" stroke="#28291f" stroke-width="2"/><use href="#book" x="100"/></g>
+<g transform="matrix(.8 .28 0 .7 737 195)"><path d="M0 0h19v47H0z" fill="#d8a18c" stroke="#28291f" stroke-width="2"/><use href="#book" x="24"/><use href="#book" x="41"/><path d="M60 23h65v24H60z" fill="#faf0d4" stroke="#28291f" stroke-width="2"/><path d="M60 31h65m-65 7h65" stroke="#28291f" stroke-width="2"/></g>
+<!-- small wall art -->
+<path d="m650 114 40 14v50l-40-14Z" fill="#f9edd3" stroke="#28291f" stroke-width="3"/>
+<path d="m660 140 9-13 3 17 10-3-6 11 7 13-13-8-8 4 2-13Z" fill="#e4ad38" stroke="#28291f" stroke-width="1.5"/>
+<!-- floor rug, coffee meeting spot -->
+<path d="m319 375 223-37 140 71-224 42Z" fill="#9fae91" stroke="#28291f" stroke-width="2.5"/>
+<path d="m334 377 208-32 123 61-207 36Z" fill="url(#rug)" stroke="#4c6254" stroke-width="2"/>
+<path d="m315 379-14 3m24 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m25 3-14 3m237-75 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2m-3 7 13-2" stroke="#67745f" stroke-width="2"/>
+<g stroke="#28291f" stroke-width="3" stroke-linejoin="round">
+<!-- couch -->
+<path d="m330 338 3 52m97-24-1 53" stroke-width="6"/>
+<path d="m326 306 89 27 30 47-91-28Z" fill="#d39171"/>
+<path d="m327 299 86 27q10 4 12 15l7 23-82-26q-12-3-14-13Z" fill="#e5a688"/>
+<path d="m344 343 77 23 26 14-75-24Z" fill="#eab998"/>
+<path d="m321 324 20 6 10 35-18-6Z" fill="#d39171"/>
+<path d="m418 355 18 7 13 32-18-7Z" fill="#d39171"/>
+<path d="m350 318 25 8 9 24-26-8Z" fill="#f8df87" stroke-width="2"/>
+<!-- coffee table -->
+<path d="m483 381-7 32m74-18 6 33m-35-21v25" stroke-width="4"/>
+<ellipse cx="514" cy="379" rx="62" ry="26" transform="rotate(12 514 379)" fill="#d8a879"/>
+<ellipse cx="514" cy="374" rx="62" ry="26" transform="rotate(12 514 374)" fill="#f0d19f"/>
+<path d="m523 365 29 8-12 11-29-8Z" fill="#90abb0" stroke-width="2"/>
+</g>
+<use href="#coffee" transform="translate(491 366) scale(.65)"/>
+<use href="#stool" transform="translate(603 373) scale(.85)"/>
+<!-- filing cabinet -->
+<g stroke="#28291f" stroke-width="3" stroke-linejoin="round">
+<path d="m736 335 93-14 43 20-95 17Z" fill="#adc3bf"/>
+<path d="m737 335 40 23v87l-40-23Z" fill="#728f87"/>
+<path d="m777 358 95-17-2 88-93 16Z" fill="#a3b7a6"/>
+<path d="m785 365 78-14v30l-78 13zm0 35 78-13-1 33-77 13Z" fill="#bdc9b3" stroke-width="2"/>
+<path d="m815 369 20-3v10l-20 3zm0 36 20-3v10l-20 3Z" fill="#f9e9bf" stroke-width="1.5"/>
+<path d="m814 384 21-4m-21 39 21-4" stroke-width="3"/>
+<path d="m739 323 47-6 36 19-47 7Z" fill="#f7edd3" stroke-width="2"/>
+<path d="m739 316 47-6 36 19-47 7Z" fill="#dfad56" stroke-width="2"/>
+<path d="m748 311 36-5 28 15-36 6Z" fill="#f8edcf" stroke-width="2"/>
+</g>
+<!-- plants, entrance mat, floor details -->
+<use href="#plant" transform="translate(102 309) scale(.82)"/>
+<use href="#plant" transform="translate(887 308) scale(1.1)"/>
+<use href="#plant" transform="translate(636 271) scale(.75)"/>
+<path d="m96 403 102-17 64 29-105 18Z" fill="#d6a169" stroke="#28291f" stroke-width="2.5"/>
+<path d="m109 405 87-14 52 23-89 15Z" stroke="#8c633f" stroke-width="1.5"/>
+<text x="164" y="413" text-anchor="middle" transform="rotate(5 164 413)" fill="#342d20" font-family="Arial,sans-serif" font-size="12" font-weight="900">OH, HELLO.</text>
+<path d="m294 411 24 9-21 11m-24-1q-29 20-8 32 16 10 37 5" stroke="#696852" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="m682 317 19-3m-10-8 1 17" stroke="#a8873c" stroke-width="2.5"/>
+<path d="m57 446 13-2m-7-6 1 12M868 463l15-2m-9-7 2 15" stroke="#a8873c" stroke-width="2.5"/>
+<!-- original wall lettering -->
+<text x="379" y="157" transform="rotate(-8 379 157)" fill="#584b32" font-family="Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2"> </text>
+<g transform="translate(665 468) rotate(-8)"><path d="M0 0q45 8 81-4m-11-5 13 4-9 10" stroke="#736a50" stroke-width="2.2"/><text x="-35" y="25" fill="#736a50" font-family="Georgia,serif" font-style="italic" font-size="14">there’s a story in here.</text></g>
+</svg>

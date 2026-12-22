@@ -1,0 +1,76 @@
+{
+  "contract": "Interaction markers the Blender scene must provide. Positions come from the exported GLB.",
+  "generatedBy": "scripts/export-world-data.mjs",
+  "markers": [
+    {
+      "name": "Interaction_Door",
+      "interactionType": "info_panel",
+      "interactionText": "Hello — I'm Khalil Al Zumot",
+      "discoveryId": "about",
+      "room": "The front door"
+    },
+    {
+      "name": "Interaction_Bookshelf",
+      "interactionType": "info_panel",
+      "interactionText": "Skills and toolkit",
+      "discoveryId": "skills",
+      "room": "The bookshelf"
+    },
+    {
+      "name": "Interaction_Whiteboard",
+      "interactionType": "project_list",
+      "interactionText": "Case studies",
+      "discoveryId": "work",
+      "room": "The whiteboard"
+    },
+    {
+      "name": "Interaction_FilingCabinet",
+      "interactionType": "experience_list",
+      "interactionText": "Career archive",
+      "discoveryId": "experience",
+      "room": "The filing cabinets"
+    },
+    {
+      "name": "Interaction_Computer",
+      "interactionType": "computer",
+      "interactionText": "Use the computer",
+      "discoveryId": "library",
+      "room": "The computer"
+    },
+    {
+      "name": "Interaction_Sofa",
+      "interactionType": "contact",
+      "interactionText": "Let's talk",
+      "discoveryId": "contact",
+      "room": "The sofa"
+    },
+    {
+      "name": "Interaction_CV",
+      "interactionType": "download_cv",
+      "interactionText": "Download the CV",
+      "discoveryId": "cv",
+      "room": "The personnel file"
+    },
+    {
+      "name": "Interaction_Plant",
+      "interactionType": "water_plant",
+      "interactionText": "Water the plant",
+      "discoveryId": "secret",
+      "room": "The front door"
+    },
+    {
+      "name": "Interaction_Cat",
+      "interactionType": "pet_cat",
+      "interactionText": "Pet the cat",
+      "discoveryId": "cat",
+      "room": "The cat bed"
+    },
+    {
+      "name": "Interaction_FishTank",
+      "interactionType": "feed_fish",
+      "interactionText": "Feed the fish",
+      "discoveryId": "fish",
+      "room": "The fish tank"
+    }
+  ]
+}

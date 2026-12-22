@@ -1,0 +1,239 @@
+{
+ "theme": null,
+ "format": "mp3",
+ "formats": [
+  "mp3"
+ ],
+ "sounds": [
+  {
+   "name": "typing",
+   "file": "typing.mp3",
+   "files": [
+    "typing.mp3"
+   ],
+   "sound": "keyboard/laptop",
+   "dur_s": 1.405,
+   "lufs_max": -16.9,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 5,
+    "recording": "recording 1 of 5"
+   }
+  },
+  {
+   "name": "meow",
+   "file": "meow.mp3",
+   "files": [
+    "meow.mp3",
+    "meow-2.mp3",
+    "meow-3.mp3"
+   ],
+   "sound": "Khalil's own recording",
+   "dur_s": 0.78,
+   "lufs_max": -21,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "purr",
+   "file": "purr.mp3",
+   "files": [
+    "purr.mp3"
+   ],
+   "sound": "cat/purr",
+   "dur_s": 2.619,
+   "lufs_max": -16.9,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "food-shake",
+   "file": "food-shake.mp3",
+   "files": [
+    "food-shake.mp3"
+   ],
+   "sound": "shaker/tick",
+   "dur_s": 1.466,
+   "lufs_max": -14.3,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "bubbles",
+   "file": "bubbles.mp3",
+   "files": [
+    "bubbles.mp3"
+   ],
+   "sound": "bubble/rise",
+   "dur_s": 0.892,
+   "lufs_max": -16.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "water-pour",
+   "file": "water-pour.mp3",
+   "files": [
+    "water-pour.mp3"
+   ],
+   "sound": "water/pour",
+   "dur_s": 2.364,
+   "lufs_max": -15.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "drawer",
+   "file": "drawer.mp3",
+   "files": [
+    "drawer.mp3"
+   ],
+   "sound": "open/drawer",
+   "dur_s": 0.679,
+   "lufs_max": -14.6,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "page",
+   "file": "page.mp3",
+   "files": [
+    "page.mp3"
+   ],
+   "sound": "page/turn",
+   "dur_s": 1.112,
+   "lufs_max": -18.5,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 3,
+    "recording": "recording 1 of 3"
+   }
+  },
+  {
+   "name": "marker",
+   "file": "marker.mp3",
+   "files": [
+    "marker.mp3"
+   ],
+   "sound": "marker/whiteboard",
+   "dur_s": 2.527,
+   "lufs_max": -14.6,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 2,
+    "of": 2,
+    "recording": "recording 2 of 2"
+   }
+  },
+  {
+   "name": "cushion",
+   "file": "cushion.mp3",
+   "files": [
+    "cushion.mp3"
+   ],
+   "sound": "thump/soft",
+   "dur_s": 0.086,
+   "lufs_max": -24.1,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 3,
+    "of": 8,
+    "recording": "recording 3 of 8"
+   }
+  },
+  {
+   "name": "paper",
+   "file": "paper.mp3",
+   "files": [
+    "paper.mp3"
+   ],
+   "sound": "slide/paper",
+   "dur_s": 0.316,
+   "lufs_max": -16.2,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 1,
+    "of": 1,
+    "recording": "recording 1 of 1"
+   }
+  },
+  {
+   "name": "step",
+   "file": "step.mp3",
+   "files": [
+    "step.mp3"
+   ],
+   "sound": "step/floorboard",
+   "dur_s": 0.629,
+   "lufs_max": -21.3,
+   "loop": false,
+   "ok": true,
+   "member": {
+    "n": 4,
+    "of": 7,
+    "recording": "recording 4 of 7"
+   }
+  },
+  {
+   "name": "pop",
+   "file": "pop.mp3",
+   "files": [
+    "pop.mp3"
+   ],
+   "sound": "pop/bubble",
+   "dur_s": 0.319,
+   "lufs_max": -21.3,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "discover",
+   "file": "discover.mp3",
+   "files": [
+    "discover.mp3"
+   ],
+   "sound": "secret/reveal",
+   "dur_s": 1.957,
+   "lufs_max": -15.9,
+   "loop": false,
+   "ok": true,
+   "pitch": "A5"
+  },
+  {
+   "name": "coffee-brew",
+   "file": "coffee-brew.mp3",
+   "files": [
+    "coffee-brew.mp3"
+   ],
+   "sound": "coffee_machine/brew",
+   "dur_s": 2.83,
+   "lufs_max": -14,
+   "loop": false,
+   "ok": true
+  },
+  {
+   "name": "cup",
+   "file": "cup.mp3",
+   "files": [
+    "cup.mp3"
+   ],
+   "sound": "cup/set",
+   "dur_s": 0.28,
+   "lufs_max": -15,
+   "loop": false,
+   "ok": true
+  }
+ ]
+}

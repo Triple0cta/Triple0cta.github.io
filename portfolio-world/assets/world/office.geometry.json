@@ -1,0 +1,3644 @@
+{
+  "generatedBy": "portfolio-world/blender/scripts/simple_office.py",
+  "blender": "5.2.1 LTS",
+  "seed": 6,
+  "units": "metres",
+  "room": {
+    "size": 6.0,
+    "wallHeight": 2.6,
+    "wallThickness": 0.12
+  },
+  "navigation": {
+    "avatarRadius": 0.28,
+    "walkable": {
+      "minX": -2.88,
+      "maxX": 2.88,
+      "minY": -2.88,
+      "maxY": 2.88
+    },
+    "obstacles": [
+      {
+        "name": "DeskTop",
+        "min": [
+          -1.65,
+          2.141
+        ],
+        "max": [
+          0.65,
+          2.87
+        ]
+      },
+      {
+        "name": "OfficeChair",
+        "min": [
+          -0.776,
+          1.441
+        ],
+        "max": [
+          -0.064,
+          2.1
+        ]
+      },
+      {
+        "name": "LowUnit",
+        "min": [
+          2.466,
+          0.2
+        ],
+        "max": [
+          2.88,
+          1.95
+        ]
+      },
+      {
+        "name": "FloorLamp",
+        "min": [
+          -2.78,
+          1.57
+        ],
+        "max": [
+          -2.42,
+          1.93
+        ]
+      },
+      {
+        "name": "BookshelfBack",
+        "min": [
+          0.75,
+          2.84
+        ],
+        "max": [
+          1.95,
+          2.88
+        ]
+      },
+      {
+        "name": "BookshelfSide_0",
+        "min": [
+          0.75,
+          2.54
+        ],
+        "max": [
+          0.81,
+          2.84
+        ]
+      },
+      {
+        "name": "BookshelfSide_1",
+        "min": [
+          1.89,
+          2.54
+        ],
+        "max": [
+          1.95,
+          2.84
+        ]
+      },
+      {
+        "name": "FilingCabinet",
+        "min": [
+          -2.8,
+          2.373
+        ],
+        "max": [
+          -2.3,
+          2.88
+        ]
+      },
+      {
+        "name": "FilingCabinet_1",
+        "min": [
+          -2.28,
+          2.373
+        ],
+        "max": [
+          -1.78,
+          2.88
+        ]
+      },
+      {
+        "name": "FilingCabinetShort",
+        "min": [
+          2.2,
+          2.373
+        ],
+        "max": [
+          2.7,
+          2.88
+        ]
+      },
+      {
+        "name": "TankStand",
+        "min": [
+          2.37,
+          -2.01
+        ],
+        "max": [
+          2.83,
+          -1.19
+        ]
+      },
+      {
+        "name": "Plant",
+        "min": [
+          -1.102,
+          -2.49
+        ],
+        "max": [
+          -0.598,
+          -2.01
+        ]
+      },
+      {
+        "name": "WateringCan",
+        "min": [
+          -0.32,
+          -2.593
+        ],
+        "max": [
+          0.06,
+          -2.147
+        ]
+      },
+      {
+        "name": "CatBed",
+        "min": [
+          -2.77,
+          -0.75
+        ],
+        "max": [
+          -2.07,
+          -0.05
+        ]
+      },
+      {
+        "name": "CoffeeBar",
+        "min": [
+          -2.875,
+          0.15
+        ],
+        "max": [
+          -2.385,
+          1.41
+        ]
+      },
+      {
+        "name": "Sofa",
+        "min": [
+          0.425,
+          -2.56
+        ],
+        "max": [
+          1.875,
+          -1.84
+        ]
+      },
+      {
+        "name": "CoffeeTable",
+        "min": [
+          -1.1,
+          -0.937
+        ],
+        "max": [
+          1.3,
+          -0.062
+        ]
+      },
+      {
+        "name": "CoffeeTable",
+        "min": [
+          -0.944,
+          -1.2
+        ],
+        "max": [
+          1.144,
+          0.2
+        ]
+      },
+      {
+        "name": "CoffeeTable",
+        "min": [
+          -0.62,
+          -1.375
+        ],
+        "max": [
+          0.82,
+          0.375
+        ]
+      },
+      {
+        "name": "Backpack",
+        "min": [
+          0.093,
+          -2.621
+        ],
+        "max": [
+          0.527,
+          -2.219
+        ]
+      },
+      {
+        "name": "ExtraPlant_0",
+        "min": [
+          2.214,
+          -2.692
+        ],
+        "max": [
+          2.786,
+          -2.108
+        ]
+      }
+    ]
+  },
+  "markers": [
+    {
+      "name": "Interaction_Bookshelf",
+      "discoveryId": "skills",
+      "interactionType": "info_panel",
+      "interactionText": "Skills and toolkit",
+      "position": [
+        1.35,
+        2.17,
+        1.35
+      ]
+    },
+    {
+      "name": "Interaction_CV",
+      "discoveryId": "cv",
+      "interactionType": "download_cv",
+      "interactionText": "Download the CV",
+      "position": [
+        0.44,
+        2.05,
+        0.9
+      ]
+    },
+    {
+      "name": "Interaction_Cat",
+      "discoveryId": "cat",
+      "interactionType": "pet_cat",
+      "interactionText": "Pet the cat",
+      "position": [
+        -1.95,
+        -0.4,
+        0.55
+      ]
+    },
+    {
+      "name": "Interaction_Computer",
+      "discoveryId": "library",
+      "interactionType": "computer",
+      "interactionText": "Use the computer",
+      "position": [
+        -1.05,
+        1.9,
+        1.25
+      ]
+    },
+    {
+      "name": "Interaction_Door",
+      "discoveryId": "about",
+      "interactionType": "info_panel",
+      "interactionText": "Hello \u2014 I'm Khalil Al Zumot",
+      "position": [
+        -2.2,
+        -2.2,
+        1.1
+      ]
+    },
+    {
+      "name": "Interaction_FilingCabinet",
+      "discoveryId": "experience",
+      "interactionType": "experience_list",
+      "interactionText": "Career archive",
+      "position": [
+        -2.3,
+        2.05,
+        1.0
+      ]
+    },
+    {
+      "name": "Interaction_FishTank",
+      "discoveryId": "fish",
+      "interactionType": "feed_fish",
+      "interactionText": "Feed the fish",
+      "position": [
+        2.0,
+        -1.6,
+        1.0
+      ]
+    },
+    {
+      "name": "Interaction_Plant",
+      "discoveryId": "secret",
+      "interactionType": "water_plant",
+      "interactionText": "Water the plant",
+      "position": [
+        -0.55,
+        -1.75,
+        0.8
+      ]
+    },
+    {
+      "name": "Interaction_Sofa",
+      "discoveryId": "contact",
+      "interactionType": "contact",
+      "interactionText": "Let's talk",
+      "position": [
+        1.6,
+        -1.45,
+        0.9
+      ]
+    },
+    {
+      "name": "Interaction_Whiteboard",
+      "discoveryId": "work",
+      "interactionType": "project_list",
+      "interactionText": "Case studies",
+      "position": [
+        2.1,
+        1.15,
+        1.95
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "name": "AvatarBody",
+      "materials": [
+        "barbarian_texture"
+      ],
+      "min": [
+        -0.2401,
+        0.1935,
+        0.2204
+      ],
+      "max": [
+        0.2401,
+        0.6138,
+        0.7852
+      ]
+    },
+    {
+      "name": "AvatarCollar",
+      "materials": [
+        "InkMat"
+      ],
+      "min": [
+        -0.05,
+        0.502,
+        0.565
+      ],
+      "max": [
+        0.05,
+        0.552,
+        0.665
+      ]
+    },
+    {
+      "name": "AvatarEyes",
+      "materials": [
+        "AvatarEyeWhiteMat"
+      ],
+      "min": [
+        -0.1613,
+        0.527,
+        0.89
+      ],
+      "max": [
+        0.158,
+        0.7959,
+        0.99
+      ]
+    },
+    {
+      "name": "AvatarHead",
+      "materials": [
+        "barbarian_texture"
+      ],
+      "min": [
+        -0.3177,
+        0.1307,
+        0.6642
+      ],
+      "max": [
+        0.3177,
+        0.7081,
+        1.28
+      ]
+    },
+    {
+      "name": "AvatarLeftArm",
+      "materials": [
+        "barbarian_texture"
+      ],
+      "min": [
+        -0.5686,
+        0.3105,
+        0.5706
+      ],
+      "max": [
+        -0.0327,
+        0.4895,
+        0.7641
+      ]
+    },
+    {
+      "name": "AvatarLeftLeg",
+      "materials": [
+        "barbarian_texture"
+      ],
+      "min": [
+        -0.1687,
+        0.3231,
+        -0.0
+      ],
+      "max": [
+        -0.0287,
+        0.5546,
+        0.3098
+      ]
+    },
+    {
+      "name": "AvatarRightArm",
+      "materials": [
+        "barbarian_texture"
+      ],
+      "min": [
+        0.052,
+        0.3225,
+        0.5706
+      ],
+      "max": [
+        0.5686,
+        0.4775,
+        0.7276
+      ]
+    },
+    {
+      "name": "AvatarRightLeg",
+      "materials": [
+        "barbarian_texture"
+      ],
+      "min": [
+        0.0287,
+        0.3231,
+        -0.0
+      ],
+      "max": [
+        0.1687,
+        0.5546,
+        0.3098
+      ]
+    },
+    {
+      "name": "AvatarSmile",
+      "materials": [
+        "AvatarLipMat"
+      ],
+      "min": [
+        -0.0512,
+        0.6691,
+        0.777
+      ],
+      "max": [
+        0.0512,
+        0.6829,
+        0.8173
+      ]
+    },
+    {
+      "name": "BackWall",
+      "materials": [
+        "BrickMat"
+      ],
+      "min": [
+        -3.0,
+        2.88,
+        0.0
+      ],
+      "max": [
+        3.0,
+        3.0,
+        2.6
+      ]
+    },
+    {
+      "name": "BackWallCap",
+      "materials": [
+        "WallCapMat"
+      ],
+      "min": [
+        -3.01,
+        2.87,
+        2.6
+      ],
+      "max": [
+        3.01,
+        3.01,
+        2.67
+      ]
+    },
+    {
+      "name": "Backpack",
+      "materials": [
+        "BackpackMat"
+      ],
+      "min": [
+        0.0926,
+        -2.6213,
+        0.0
+      ],
+      "max": [
+        0.5274,
+        -2.2187,
+        0.45
+      ]
+    },
+    {
+      "name": "Binder_0_0",
+      "materials": [
+        "BinderMat_0_0"
+      ],
+      "min": [
+        1.185,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.255,
+        2.81,
+        0.672
+      ]
+    },
+    {
+      "name": "Binder_0_1",
+      "materials": [
+        "BinderMat_0_1"
+      ],
+      "min": [
+        1.265,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.345,
+        2.81,
+        0.699
+      ]
+    },
+    {
+      "name": "Binder_0_2",
+      "materials": [
+        "BinderMat_0_2"
+      ],
+      "min": [
+        1.355,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.425,
+        2.81,
+        0.686
+      ]
+    },
+    {
+      "name": "Binder_0_3",
+      "materials": [
+        "BinderMat_0_3"
+      ],
+      "min": [
+        1.435,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.505,
+        2.81,
+        0.694
+      ]
+    },
+    {
+      "name": "Binder_0_4",
+      "materials": [
+        "BinderMat_0_4"
+      ],
+      "min": [
+        1.515,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.595,
+        2.81,
+        0.714
+      ]
+    },
+    {
+      "name": "Binder_0_5",
+      "materials": [
+        "BinderMat_0_5"
+      ],
+      "min": [
+        1.605,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.685,
+        2.81,
+        0.704
+      ]
+    },
+    {
+      "name": "Binder_0_6",
+      "materials": [
+        "BinderMat_0_6"
+      ],
+      "min": [
+        1.695,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.775,
+        2.81,
+        0.698
+      ]
+    },
+    {
+      "name": "Binder_0_7",
+      "materials": [
+        "BinderMat_0_7"
+      ],
+      "min": [
+        1.785,
+        2.57,
+        0.4
+      ],
+      "max": [
+        1.855,
+        2.81,
+        0.703
+      ]
+    },
+    {
+      "name": "Binder_1_0",
+      "materials": [
+        "BinderMat_1_0"
+      ],
+      "min": [
+        1.185,
+        2.57,
+        0.8
+      ],
+      "max": [
+        1.245,
+        2.81,
+        1.088
+      ]
+    },
+    {
+      "name": "Binder_1_1",
+      "materials": [
+        "BinderMat_1_1"
+      ],
+      "min": [
+        1.255,
+        2.57,
+        0.8
+      ],
+      "max": [
+        1.325,
+        2.81,
+        1.092
+      ]
+    },
+    {
+      "name": "Binder_1_3",
+      "materials": [
+        "BinderMat_1_3"
+      ],
+      "min": [
+        1.575,
+        2.57,
+        0.8
+      ],
+      "max": [
+        1.635,
+        2.81,
+        1.118
+      ]
+    },
+    {
+      "name": "Binder_1_4",
+      "materials": [
+        "BinderMat_1_4"
+      ],
+      "min": [
+        1.645,
+        2.57,
+        0.8
+      ],
+      "max": [
+        1.705,
+        2.81,
+        1.111
+      ]
+    },
+    {
+      "name": "Binder_1_5",
+      "materials": [
+        "BinderMat_1_5"
+      ],
+      "min": [
+        1.715,
+        2.57,
+        0.8
+      ],
+      "max": [
+        1.785,
+        2.81,
+        1.117
+      ]
+    },
+    {
+      "name": "Binder_1_6",
+      "materials": [
+        "BinderMat_1_6"
+      ],
+      "min": [
+        1.795,
+        2.57,
+        0.8
+      ],
+      "max": [
+        1.875,
+        2.81,
+        1.099
+      ]
+    },
+    {
+      "name": "Binder_2_0",
+      "materials": [
+        "BinderMat_2_0"
+      ],
+      "min": [
+        1.185,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.265,
+        2.81,
+        1.488
+      ]
+    },
+    {
+      "name": "Binder_2_1",
+      "materials": [
+        "BinderMat_2_1"
+      ],
+      "min": [
+        1.275,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.345,
+        2.81,
+        1.485
+      ]
+    },
+    {
+      "name": "Binder_2_2",
+      "materials": [
+        "BinderMat_2_2"
+      ],
+      "min": [
+        1.355,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.415,
+        2.81,
+        1.474
+      ]
+    },
+    {
+      "name": "Binder_2_3",
+      "materials": [
+        "BinderMat_2_3"
+      ],
+      "min": [
+        1.425,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.505,
+        2.81,
+        1.48
+      ]
+    },
+    {
+      "name": "Binder_2_4",
+      "materials": [
+        "BinderMat_2_4"
+      ],
+      "min": [
+        1.515,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.595,
+        2.81,
+        1.483
+      ]
+    },
+    {
+      "name": "Binder_2_5",
+      "materials": [
+        "BinderMat_2_5"
+      ],
+      "min": [
+        1.605,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.665,
+        2.81,
+        1.489
+      ]
+    },
+    {
+      "name": "Binder_2_6",
+      "materials": [
+        "BinderMat_2_6"
+      ],
+      "min": [
+        1.675,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.735,
+        2.81,
+        1.5
+      ]
+    },
+    {
+      "name": "Binder_2_7",
+      "materials": [
+        "BinderMat_2_7"
+      ],
+      "min": [
+        1.745,
+        2.57,
+        1.2
+      ],
+      "max": [
+        1.825,
+        2.81,
+        1.471
+      ]
+    },
+    {
+      "name": "Binder_3_0",
+      "materials": [
+        "BinderMat_3_0"
+      ],
+      "min": [
+        0.82,
+        2.57,
+        1.6
+      ],
+      "max": [
+        0.88,
+        2.81,
+        1.902
+      ]
+    },
+    {
+      "name": "Binder_3_1",
+      "materials": [
+        "BinderMat_3_1"
+      ],
+      "min": [
+        0.89,
+        2.57,
+        1.6
+      ],
+      "max": [
+        0.97,
+        2.81,
+        1.901
+      ]
+    },
+    {
+      "name": "Binder_3_2",
+      "materials": [
+        "BinderMat_3_2"
+      ],
+      "min": [
+        0.98,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.05,
+        2.81,
+        1.889
+      ]
+    },
+    {
+      "name": "Binder_3_3",
+      "materials": [
+        "BinderMat_3_3"
+      ],
+      "min": [
+        1.06,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.13,
+        2.81,
+        1.876
+      ]
+    },
+    {
+      "name": "Binder_3_4",
+      "materials": [
+        "BinderMat_3_4"
+      ],
+      "min": [
+        1.14,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.2,
+        2.81,
+        1.879
+      ]
+    },
+    {
+      "name": "Binder_3_5",
+      "materials": [
+        "BinderMat_3_5"
+      ],
+      "min": [
+        1.21,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.29,
+        2.81,
+        1.92
+      ]
+    },
+    {
+      "name": "Binder_3_6",
+      "materials": [
+        "BinderMat_3_6"
+      ],
+      "min": [
+        1.3,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.37,
+        2.81,
+        1.882
+      ]
+    },
+    {
+      "name": "Binder_3_7",
+      "materials": [
+        "BinderMat_3_7"
+      ],
+      "min": [
+        1.38,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.46,
+        2.81,
+        1.904
+      ]
+    },
+    {
+      "name": "Binder_3_8",
+      "materials": [
+        "BinderMat_3_8"
+      ],
+      "min": [
+        1.47,
+        2.57,
+        1.6
+      ],
+      "max": [
+        1.54,
+        2.81,
+        1.909
+      ]
+    },
+    {
+      "name": "Book_0_0",
+      "materials": [
+        "BookMat_0_0"
+      ],
+      "min": [
+        0.83,
+        2.58,
+        0.4
+      ],
+      "max": [
+        0.91,
+        2.8,
+        0.69
+      ]
+    },
+    {
+      "name": "Book_0_1",
+      "materials": [
+        "BookMat_0_1"
+      ],
+      "min": [
+        0.935,
+        2.58,
+        0.4
+      ],
+      "max": [
+        1.015,
+        2.8,
+        0.691
+      ]
+    },
+    {
+      "name": "Book_0_2",
+      "materials": [
+        "BookMat_0_2"
+      ],
+      "min": [
+        1.04,
+        2.58,
+        0.4
+      ],
+      "max": [
+        1.12,
+        2.8,
+        0.674
+      ]
+    },
+    {
+      "name": "Book_1_0",
+      "materials": [
+        "BookMat_1_0"
+      ],
+      "min": [
+        0.83,
+        2.58,
+        0.8
+      ],
+      "max": [
+        0.91,
+        2.8,
+        1.084
+      ]
+    },
+    {
+      "name": "Book_1_1",
+      "materials": [
+        "BookMat_1_1"
+      ],
+      "min": [
+        0.935,
+        2.58,
+        0.8
+      ],
+      "max": [
+        1.015,
+        2.8,
+        1.092
+      ]
+    },
+    {
+      "name": "Book_1_2",
+      "materials": [
+        "BookMat_1_2"
+      ],
+      "min": [
+        1.04,
+        2.58,
+        0.8
+      ],
+      "max": [
+        1.12,
+        2.8,
+        1.067
+      ]
+    },
+    {
+      "name": "Book_2_0",
+      "materials": [
+        "BookMat_2_0"
+      ],
+      "min": [
+        0.83,
+        2.58,
+        1.2
+      ],
+      "max": [
+        0.91,
+        2.8,
+        1.495
+      ]
+    },
+    {
+      "name": "Book_2_1",
+      "materials": [
+        "BookMat_2_1"
+      ],
+      "min": [
+        0.935,
+        2.58,
+        1.2
+      ],
+      "max": [
+        1.015,
+        2.8,
+        1.475
+      ]
+    },
+    {
+      "name": "Book_2_2",
+      "materials": [
+        "BookMat_2_2"
+      ],
+      "min": [
+        1.04,
+        2.58,
+        1.2
+      ],
+      "max": [
+        1.12,
+        2.8,
+        1.496
+      ]
+    },
+    {
+      "name": "BookshelfBack",
+      "materials": [
+        "ShelfMat"
+      ],
+      "min": [
+        0.75,
+        2.84,
+        0.0
+      ],
+      "max": [
+        1.95,
+        2.88,
+        2.0
+      ]
+    },
+    {
+      "name": "BookshelfPlinth",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.78,
+        2.54,
+        0.0
+      ],
+      "max": [
+        1.92,
+        2.84,
+        0.08
+      ]
+    },
+    {
+      "name": "BookshelfSide_0",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.75,
+        2.54,
+        0.0
+      ],
+      "max": [
+        0.81,
+        2.84,
+        2.0
+      ]
+    },
+    {
+      "name": "BookshelfSide_1",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        1.89,
+        2.54,
+        0.0
+      ],
+      "max": [
+        1.95,
+        2.84,
+        2.0
+      ]
+    },
+    {
+      "name": "BookshelfTop",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.73,
+        2.53,
+        2.0
+      ],
+      "max": [
+        1.97,
+        2.85,
+        2.04
+      ]
+    },
+    {
+      "name": "CV",
+      "materials": [
+        "CVMat"
+      ],
+      "min": [
+        0.3107,
+        2.2685,
+        0.74
+      ],
+      "max": [
+        0.5693,
+        2.5915,
+        0.746
+      ]
+    },
+    {
+      "name": "CVSecondPage",
+      "materials": [
+        "CVMat"
+      ],
+      "min": [
+        0.3079,
+        2.2999,
+        0.746
+      ],
+      "max": [
+        0.5321,
+        2.6001,
+        0.75
+      ]
+    },
+    {
+      "name": "Candle",
+      "materials": [
+        "WaxMat"
+      ],
+      "min": [
+        -0.395,
+        -0.805,
+        0.34
+      ],
+      "max": [
+        -0.325,
+        -0.735,
+        0.42
+      ]
+    },
+    {
+      "name": "CandleFlame",
+      "materials": [
+        "FlameMat"
+      ],
+      "min": [
+        -0.3714,
+        -0.782,
+        0.4188
+      ],
+      "max": [
+        -0.3486,
+        -0.758,
+        0.4572
+      ]
+    },
+    {
+      "name": "CatBed",
+      "materials": [
+        "CatBedMat.001",
+        "CushionMat.002",
+        "RugBorderMat.002"
+      ],
+      "min": [
+        -2.77,
+        -0.75,
+        0.0
+      ],
+      "max": [
+        -2.07,
+        -0.05,
+        0.16
+      ]
+    },
+    {
+      "name": "ChessSet",
+      "materials": [
+        "ShelfMat.001",
+        "ChessLightMat.001",
+        "ChessDarkMat.001"
+      ],
+      "min": [
+        0.42,
+        -0.92,
+        0.34
+      ],
+      "max": [
+        0.8,
+        -0.54,
+        0.453
+      ]
+    },
+    {
+      "name": "CoffeeBar",
+      "materials": [
+        "FurnMaple",
+        "FurnBlack",
+        "BarGreenMat",
+        "BarInsideMat",
+        "BarPanelMat",
+        "MachineCreamMat",
+        "BarOrangeMat",
+        "CoffeeMat",
+        "StandWalnut",
+        "BasketMat",
+        "CabinetBrassMat",
+        "CVMat",
+        "HopperMat"
+      ],
+      "min": [
+        -2.875,
+        0.15,
+        0.0
+      ],
+      "max": [
+        -2.385,
+        1.41,
+        1.2795
+      ]
+    },
+    {
+      "name": "CoffeeTable",
+      "materials": [
+        "FurnMaple",
+        "FurnWalnut"
+      ],
+      "min": [
+        -1.1,
+        -1.375,
+        0.0
+      ],
+      "max": [
+        1.3,
+        0.375,
+        0.34
+      ]
+    },
+    {
+      "name": "ComputerMonitor",
+      "materials": [
+        "FurnBlack",
+        "FurnScreenGlass"
+      ],
+      "min": [
+        -0.97,
+        2.5338,
+        0.74
+      ],
+      "max": [
+        0.13,
+        2.815,
+        1.365
+      ]
+    },
+    {
+      "name": "ComputerScreen",
+      "materials": [
+        "ScreenMat"
+      ],
+      "min": [
+        -0.959,
+        2.5435,
+        0.906
+      ],
+      "max": [
+        0.119,
+        2.6655,
+        1.354
+      ]
+    },
+    {
+      "name": "DeskLamp",
+      "materials": [
+        "LampBaseMat.001",
+        "CushionMat.001",
+        "LampShadeMat.001"
+      ],
+      "min": [
+        -1.5484,
+        2.4451,
+        0.74
+      ],
+      "max": [
+        -1.2516,
+        2.7549,
+        1.16
+      ]
+    },
+    {
+      "name": "DeskMat",
+      "materials": [
+        "ChairMat"
+      ],
+      "min": [
+        -0.85,
+        2.245,
+        0.74
+      ],
+      "max": [
+        0.01,
+        2.495,
+        0.746
+      ]
+    },
+    {
+      "name": "DeskTop",
+      "materials": [
+        "FurnHoney",
+        "FurnWalnut",
+        "FurnBlack"
+      ],
+      "min": [
+        -1.65,
+        2.141,
+        0.0
+      ],
+      "max": [
+        0.65,
+        2.87,
+        0.74
+      ]
+    },
+    {
+      "name": "ExtraPlant_0",
+      "materials": [
+        "LeafMat.002",
+        "PotMat.001",
+        "SoilMat.002"
+      ],
+      "min": [
+        2.0233,
+        -2.8871,
+        0.0
+      ],
+      "max": [
+        2.9767,
+        -1.9129,
+        1.0
+      ]
+    },
+    {
+      "name": "FilingCabinet",
+      "materials": [
+        "FurnBlack",
+        "CabinetEnamelMat",
+        "CabinetFrontMat",
+        "CabinetBrassMat",
+        "CVMat"
+      ],
+      "min": [
+        -2.8,
+        2.3727,
+        0.0
+      ],
+      "max": [
+        -2.3,
+        2.88,
+        1.12
+      ]
+    },
+    {
+      "name": "FilingCabinetPlant",
+      "materials": [
+        "LeafMat.001",
+        "ExtraPotMat.001",
+        "SoilMat.001"
+      ],
+      "min": [
+        -2.7506,
+        2.5337,
+        1.12
+      ],
+      "max": [
+        -2.5094,
+        2.7463,
+        1.42
+      ]
+    },
+    {
+      "name": "FilingCabinetShort",
+      "materials": [
+        "FurnBlack",
+        "CabinetEnamelMat",
+        "CabinetFrontMat",
+        "CabinetBrassMat",
+        "CVMat"
+      ],
+      "min": [
+        2.2,
+        2.3727,
+        0.0
+      ],
+      "max": [
+        2.7,
+        2.88,
+        0.72
+      ]
+    },
+    {
+      "name": "FilingCabinetShortStickyNote",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        2.2777,
+        2.373,
+        0.5377
+      ],
+      "max": [
+        2.3623,
+        2.377,
+        0.6223
+      ]
+    },
+    {
+      "name": "FilingCabinetStickyNote",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        -2.7223,
+        2.373,
+        0.9377
+      ],
+      "max": [
+        -2.6377,
+        2.377,
+        1.0223
+      ]
+    },
+    {
+      "name": "FilingCabinet_1",
+      "materials": [
+        "FurnBlack",
+        "CabinetEnamelMat",
+        "CabinetFrontMat",
+        "CabinetBrassMat",
+        "CVMat"
+      ],
+      "min": [
+        -2.28,
+        2.3727,
+        0.0
+      ],
+      "max": [
+        -1.78,
+        2.88,
+        1.12
+      ]
+    },
+    {
+      "name": "FilingCabinet_1StickyNote",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        -2.2023,
+        2.373,
+        0.9377
+      ],
+      "max": [
+        -2.1177,
+        2.377,
+        1.0223
+      ]
+    },
+    {
+      "name": "Fish",
+      "materials": [
+        "FishMat.001",
+        "FishEyeWhiteMat",
+        "FishPupilMat",
+        "FishLipMat"
+      ],
+      "min": [
+        2.4676,
+        -1.8043,
+        0.83
+      ],
+      "max": [
+        2.6324,
+        -1.6357,
+        0.945
+      ]
+    },
+    {
+      "name": "Fish2",
+      "materials": [
+        "FishMat.001",
+        "FishEyeWhiteMat",
+        "FishPupilMat",
+        "FishLipMat"
+      ],
+      "min": [
+        2.5777,
+        -1.4898,
+        0.93
+      ],
+      "max": [
+        2.7023,
+        -1.3702,
+        1.015
+      ]
+    },
+    {
+      "name": "FishTankOuter",
+      "materials": [
+        "GlassMat"
+      ],
+      "min": [
+        2.415,
+        -1.955,
+        0.6852
+      ],
+      "max": [
+        2.785,
+        -1.245,
+        1.1748
+      ]
+    },
+    {
+      "name": "FishTankWater",
+      "materials": [
+        "WaterMat"
+      ],
+      "min": [
+        2.425,
+        -1.945,
+        0.71
+      ],
+      "max": [
+        2.775,
+        -1.255,
+        1.09
+      ]
+    },
+    {
+      "name": "FloatingShelf_0",
+      "materials": [
+        "FurnWalnut"
+      ],
+      "min": [
+        -1.37,
+        2.63,
+        1.51
+      ],
+      "max": [
+        0.53,
+        2.88,
+        1.55
+      ]
+    },
+    {
+      "name": "FloatingShelf_1",
+      "materials": [
+        "FurnWalnut"
+      ],
+      "min": [
+        -1.37,
+        2.63,
+        1.93
+      ],
+      "max": [
+        0.53,
+        2.88,
+        1.97
+      ]
+    },
+    {
+      "name": "Floor",
+      "materials": [
+        "FloorMat"
+      ],
+      "min": [
+        -3.0,
+        -3.0,
+        0.0
+      ],
+      "max": [
+        3.0,
+        3.0,
+        0.0
+      ]
+    },
+    {
+      "name": "FloorBoards",
+      "materials": [
+        "WalnutBoardMat"
+      ],
+      "min": [
+        -3.0,
+        -3.0,
+        0.0015
+      ],
+      "max": [
+        3.0,
+        3.0,
+        0.0015
+      ]
+    },
+    {
+      "name": "FloorLamp",
+      "materials": [
+        "FurnBlack",
+        "FurnGlobe"
+      ],
+      "min": [
+        -2.78,
+        1.57,
+        0.0
+      ],
+      "max": [
+        -2.42,
+        1.93,
+        1.56
+      ]
+    },
+    {
+      "name": "FoodTin",
+      "materials": [
+        "StickyMat.001",
+        "TinLidMat.001"
+      ],
+      "min": [
+        2.7271,
+        -0.3329,
+        1.0
+      ],
+      "max": [
+        2.8329,
+        -0.2271,
+        1.11
+      ]
+    },
+    {
+      "name": "FrontPost",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        -3.0,
+        -3.0,
+        0.0
+      ],
+      "max": [
+        -2.66,
+        -2.88,
+        0.45
+      ]
+    },
+    {
+      "name": "FrontPostCap",
+      "materials": [
+        "WallCapMat"
+      ],
+      "min": [
+        -3.01,
+        -3.01,
+        0.45
+      ],
+      "max": [
+        -2.65,
+        -2.87,
+        0.52
+      ]
+    },
+    {
+      "name": "FrontWall",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        -1.74,
+        -3.0,
+        0.0
+      ],
+      "max": [
+        3.0,
+        -2.88,
+        0.45
+      ]
+    },
+    {
+      "name": "FrontWallCap",
+      "materials": [
+        "WallCapMat"
+      ],
+      "min": [
+        -1.75,
+        -3.01,
+        0.45
+      ],
+      "max": [
+        3.01,
+        -2.87,
+        0.52
+      ]
+    },
+    {
+      "name": "Keyboard",
+      "materials": [
+        "FurnCream"
+      ],
+      "min": [
+        -0.71,
+        2.3025,
+        0.746
+      ],
+      "max": [
+        -0.29,
+        2.4375,
+        0.764
+      ]
+    },
+    {
+      "name": "KeyboardKeys",
+      "materials": [
+        "BlanketMat",
+        "FurnCream",
+        "ChairMat"
+      ],
+      "min": [
+        -0.692,
+        2.315,
+        0.763
+      ],
+      "max": [
+        -0.308,
+        2.425,
+        0.773
+      ]
+    },
+    {
+      "name": "LeftWall",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        -3.0,
+        -3.0,
+        0.0
+      ],
+      "max": [
+        -2.88,
+        3.0,
+        0.45
+      ]
+    },
+    {
+      "name": "LeftWallCap",
+      "materials": [
+        "WallCapMat"
+      ],
+      "min": [
+        -3.01,
+        -3.01,
+        0.45
+      ],
+      "max": [
+        -2.87,
+        3.01,
+        0.52
+      ]
+    },
+    {
+      "name": "LightBar",
+      "materials": [
+        "MagentaBarMat"
+      ],
+      "min": [
+        2.784,
+        2.784,
+        0.85
+      ],
+      "max": [
+        2.816,
+        2.816,
+        2.15
+      ]
+    },
+    {
+      "name": "LowUnit",
+      "materials": [
+        "FurnMaple",
+        "FurnCream",
+        "FurnKnob",
+        "FurnMapleInside",
+        "FurnPages",
+        "FurnBookSage",
+        "FurnBookIvory",
+        "FurnBookSlate"
+      ],
+      "min": [
+        2.466,
+        0.2,
+        0.0
+      ],
+      "max": [
+        2.88,
+        1.95,
+        0.72
+      ]
+    },
+    {
+      "name": "LowUnitVase",
+      "materials": [
+        "MugMat"
+      ],
+      "min": [
+        2.5997,
+        1.6147,
+        0.7126
+      ],
+      "max": [
+        2.8003,
+        1.8153,
+        1.0252
+      ]
+    },
+    {
+      "name": "Mouse",
+      "materials": [
+        "FurnCream"
+      ],
+      "min": [
+        -0.139,
+        2.314,
+        0.746
+      ],
+      "max": [
+        -0.081,
+        2.406,
+        0.778
+      ]
+    },
+    {
+      "name": "Mug",
+      "materials": [
+        "MugMat.001"
+      ],
+      "min": [
+        0.0632,
+        2.2935,
+        0.74
+      ],
+      "max": [
+        0.2168,
+        2.4265,
+        0.835
+      ]
+    },
+    {
+      "name": "OfficeChair",
+      "materials": [
+        "FurnChairWhite",
+        "FurnChairFabric",
+        "FurnChairRim",
+        "FurnChairNet",
+        "FurnChairNetShade",
+        "FurnChairGrey",
+        "FurnChairPale",
+        "FurnChairDark",
+        "FurnChairSteel"
+      ],
+      "min": [
+        -0.776,
+        1.4413,
+        0.0
+      ],
+      "max": [
+        -0.064,
+        2.0998,
+        1.241
+      ]
+    },
+    {
+      "name": "OtherRoomsSign",
+      "materials": [
+        "PosterMat"
+      ],
+      "min": [
+        -1.075,
+        -3.024,
+        0.12
+      ],
+      "max": [
+        -0.025,
+        -3.0,
+        0.36
+      ]
+    },
+    {
+      "name": "OtherRoomsText",
+      "materials": [
+        "PosterTextMat"
+      ],
+      "min": [
+        -0.928,
+        -3.028,
+        0.2077
+      ],
+      "max": [
+        -0.1709,
+        -3.024,
+        0.2663
+      ]
+    },
+    {
+      "name": "OutsideLanding",
+      "materials": [
+        "StoneMat"
+      ],
+      "min": [
+        -2.85,
+        -3.6,
+        -0.5
+      ],
+      "max": [
+        -1.55,
+        -3.0,
+        -0.01
+      ]
+    },
+    {
+      "name": "OutsidePlinth",
+      "materials": [
+        "WallCapMat"
+      ],
+      "min": [
+        -3.05,
+        -3.05,
+        -0.51
+      ],
+      "max": [
+        3.05,
+        3.05,
+        -0.01
+      ]
+    },
+    {
+      "name": "OutsideRail",
+      "materials": [
+        "LampBaseMat"
+      ],
+      "min": [
+        -2.82,
+        -4.6,
+        0.53
+      ],
+      "max": [
+        -2.78,
+        -3.5,
+        0.57
+      ]
+    },
+    {
+      "name": "OutsideRailPost_0",
+      "materials": [
+        "LampBaseMat"
+      ],
+      "min": [
+        -2.82,
+        -3.57,
+        -0.29
+      ],
+      "max": [
+        -2.78,
+        -3.53,
+        0.55
+      ]
+    },
+    {
+      "name": "OutsideRailPost_1",
+      "materials": [
+        "LampBaseMat"
+      ],
+      "min": [
+        -2.82,
+        -4.57,
+        -0.29
+      ],
+      "max": [
+        -2.78,
+        -4.53,
+        0.55
+      ]
+    },
+    {
+      "name": "OutsideStep_0",
+      "materials": [
+        "StoneMat"
+      ],
+      "min": [
+        -2.75,
+        -3.95,
+        -0.95
+      ],
+      "max": [
+        -1.65,
+        -3.61,
+        -0.15
+      ]
+    },
+    {
+      "name": "OutsideStep_1",
+      "materials": [
+        "StoneMat"
+      ],
+      "min": [
+        -2.75,
+        -4.27,
+        -1.1
+      ],
+      "max": [
+        -1.65,
+        -3.93,
+        -0.3
+      ]
+    },
+    {
+      "name": "OutsideStep_2",
+      "materials": [
+        "StoneMat"
+      ],
+      "min": [
+        -2.75,
+        -4.59,
+        -1.25
+      ],
+      "max": [
+        -1.65,
+        -4.25,
+        -0.45
+      ]
+    },
+    {
+      "name": "OutsideWelcomeMat",
+      "materials": [
+        "WelcomeMatMat"
+      ],
+      "min": [
+        -2.6,
+        -3.525,
+        -0.01
+      ],
+      "max": [
+        -1.8,
+        -3.075,
+        0.002
+      ]
+    },
+    {
+      "name": "OutsideWelcomeText",
+      "materials": [
+        "PosterTextMat"
+      ],
+      "min": [
+        -2.3834,
+        -3.3264,
+        0.003
+      ],
+      "max": [
+        -2.0196,
+        -3.2785,
+        0.005
+      ]
+    },
+    {
+      "name": "PcTower",
+      "materials": [
+        "FurnCream",
+        "FurnPcPanel",
+        "FurnHalo",
+        "FurnNeon"
+      ],
+      "min": [
+        0.235,
+        2.2325,
+        0.004
+      ],
+      "max": [
+        0.465,
+        2.6,
+        0.434
+      ]
+    },
+    {
+      "name": "Plant",
+      "materials": [
+        "LeafMat.002",
+        "PotMat.001",
+        "SoilMat.002"
+      ],
+      "min": [
+        -1.2696,
+        -2.6494,
+        0.0
+      ],
+      "max": [
+        -0.4304,
+        -1.8506,
+        1.1
+      ]
+    },
+    {
+      "name": "Poster1",
+      "materials": [
+        "PosterMat"
+      ],
+      "min": [
+        -2.55,
+        2.86,
+        1.47
+      ],
+      "max": [
+        -1.89,
+        2.88,
+        2.37
+      ]
+    },
+    {
+      "name": "Poster1Frame",
+      "materials": [
+        "PosterTextMat"
+      ],
+      "min": [
+        -2.58,
+        2.868,
+        1.44
+      ],
+      "max": [
+        -1.86,
+        2.88,
+        2.4
+      ]
+    },
+    {
+      "name": "Poster1Smile",
+      "materials": [
+        "SmileMat"
+      ],
+      "min": [
+        -2.29,
+        2.854,
+        1.55
+      ],
+      "max": [
+        -2.15,
+        2.858,
+        1.69
+      ]
+    },
+    {
+      "name": "Poster1SmileFace",
+      "materials": [
+        "PosterMat"
+      ],
+      "min": [
+        -2.2301,
+        2.849,
+        1.5952
+      ],
+      "max": [
+        -2.2086,
+        2.851,
+        1.6358
+      ]
+    },
+    {
+      "name": "Poster1Text",
+      "materials": [
+        "PosterTextMat"
+      ],
+      "min": [
+        -2.4209,
+        2.853,
+        1.8795
+      ],
+      "max": [
+        -2.012,
+        2.857,
+        2.1935
+      ]
+    },
+    {
+      "name": "Poster3",
+      "materials": [
+        "PosterMat"
+      ],
+      "min": [
+        2.86,
+        -2.36,
+        1.125
+      ],
+      "max": [
+        2.88,
+        -1.74,
+        2.075
+      ]
+    },
+    {
+      "name": "Poster3Frame",
+      "materials": [
+        "PosterTextMat"
+      ],
+      "min": [
+        2.868,
+        -2.39,
+        1.095
+      ],
+      "max": [
+        2.88,
+        -1.71,
+        2.105
+      ]
+    },
+    {
+      "name": "Poster3Text",
+      "materials": [
+        "PosterTextMat"
+      ],
+      "min": [
+        2.853,
+        -2.1987,
+        1.4349
+      ],
+      "max": [
+        2.857,
+        -1.9053,
+        1.8397
+      ]
+    },
+    {
+      "name": "RightWall",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        2.88,
+        -3.0,
+        0.0
+      ],
+      "max": [
+        3.0,
+        3.0,
+        1.0
+      ]
+    },
+    {
+      "name": "RightWallBack",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        2.88,
+        -0.05,
+        1.0
+      ],
+      "max": [
+        3.0,
+        3.0,
+        2.15
+      ]
+    },
+    {
+      "name": "RightWallCap",
+      "materials": [
+        "WallCapMat"
+      ],
+      "min": [
+        2.87,
+        -3.01,
+        2.6
+      ],
+      "max": [
+        3.01,
+        3.01,
+        2.67
+      ]
+    },
+    {
+      "name": "RightWallFront",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        2.88,
+        -3.0,
+        1.0
+      ],
+      "max": [
+        3.0,
+        -1.15,
+        2.15
+      ]
+    },
+    {
+      "name": "RightWallUpper",
+      "materials": [
+        "WallMat"
+      ],
+      "min": [
+        2.88,
+        -3.0,
+        2.15
+      ],
+      "max": [
+        3.0,
+        3.0,
+        2.6
+      ]
+    },
+    {
+      "name": "Rug",
+      "materials": [
+        "RugWoolMat"
+      ],
+      "min": [
+        -1.38,
+        -1.53,
+        0.008
+      ],
+      "max": [
+        1.58,
+        0.53,
+        0.013
+      ]
+    },
+    {
+      "name": "RugBorder",
+      "materials": [
+        "RugBorderWoolMat"
+      ],
+      "min": [
+        -1.5,
+        -1.65,
+        0.0
+      ],
+      "max": [
+        1.7,
+        0.65,
+        0.008
+      ]
+    },
+    {
+      "name": "RugTassels",
+      "materials": [
+        "RugBorderWoolMat"
+      ],
+      "min": [
+        -1.547,
+        -1.631,
+        0.0
+      ],
+      "max": [
+        1.747,
+        0.631,
+        0.006
+      ]
+    },
+    {
+      "name": "ShelfBox_1",
+      "materials": [
+        "BoxMat"
+      ],
+      "min": [
+        1.345,
+        2.58,
+        0.8
+      ],
+      "max": [
+        1.545,
+        2.8,
+        0.94
+      ]
+    },
+    {
+      "name": "ShelfCamera",
+      "materials": [
+        "HandleMat.001",
+        "ChairMat.001",
+        "InkMat.001",
+        "LensMat",
+        "TinLidMat"
+      ],
+      "min": [
+        -1.2844,
+        2.6793,
+        1.97
+      ],
+      "max": [
+        -1.0756,
+        2.8207,
+        2.105
+      ]
+    },
+    {
+      "name": "ShelfLampBase",
+      "materials": [
+        "LampBaseMat"
+      ],
+      "min": [
+        1.68,
+        2.64,
+        1.6
+      ],
+      "max": [
+        1.78,
+        2.74,
+        1.62
+      ]
+    },
+    {
+      "name": "ShelfLampBulb",
+      "materials": [
+        "LampShadeMat"
+      ],
+      "min": [
+        1.6715,
+        2.63,
+        1.63
+      ],
+      "max": [
+        1.7885,
+        2.75,
+        1.75
+      ]
+    },
+    {
+      "name": "ShelfPlant",
+      "materials": [
+        "LeafMat.001",
+        "ExtraPotMat.001",
+        "SoilMat.001"
+      ],
+      "min": [
+        0.198,
+        2.6341,
+        1.55
+      ],
+      "max": [
+        0.442,
+        2.8659,
+        1.79
+      ]
+    },
+    {
+      "name": "ShelfTopBook_0",
+      "materials": [
+        "ComputerMat"
+      ],
+      "min": [
+        1.0,
+        2.58,
+        2.04
+      ],
+      "max": [
+        1.3,
+        2.8,
+        2.08
+      ]
+    },
+    {
+      "name": "ShelfTopBook_1",
+      "materials": [
+        "BoxMat"
+      ],
+      "min": [
+        1.0066,
+        2.5696,
+        2.08
+      ],
+      "max": [
+        1.2934,
+        2.8104,
+        2.12
+      ]
+    },
+    {
+      "name": "ShelfTopBook_2",
+      "materials": [
+        "ComputerMat"
+      ],
+      "min": [
+        1.014,
+        2.5623,
+        2.12
+      ],
+      "max": [
+        1.286,
+        2.8177,
+        2.16
+      ]
+    },
+    {
+      "name": "ShelfVase_0",
+      "materials": [
+        "ExtraPotMat"
+      ],
+      "min": [
+        -0.5361,
+        2.6639,
+        1.5448
+      ],
+      "max": [
+        -0.3639,
+        2.8361,
+        1.7733
+      ]
+    },
+    {
+      "name": "ShelfVase_1",
+      "materials": [
+        "BlanketMat"
+      ],
+      "min": [
+        -0.482,
+        2.688,
+        1.9633
+      ],
+      "max": [
+        -0.358,
+        2.812,
+        2.2174
+      ]
+    },
+    {
+      "name": "Shelf_0",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.78,
+        2.54,
+        0.36
+      ],
+      "max": [
+        1.92,
+        2.84,
+        0.4
+      ]
+    },
+    {
+      "name": "Shelf_1",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.78,
+        2.54,
+        0.76
+      ],
+      "max": [
+        1.92,
+        2.84,
+        0.8
+      ]
+    },
+    {
+      "name": "Shelf_2",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.78,
+        2.54,
+        1.16
+      ],
+      "max": [
+        1.92,
+        2.84,
+        1.2
+      ]
+    },
+    {
+      "name": "Shelf_3",
+      "materials": [
+        "DeskMat"
+      ],
+      "min": [
+        0.78,
+        2.54,
+        1.56
+      ],
+      "max": [
+        1.92,
+        2.84,
+        1.6
+      ]
+    },
+    {
+      "name": "SillPlant",
+      "materials": [
+        "PotMat",
+        "LeafMat"
+      ],
+      "min": [
+        2.7,
+        -0.98,
+        1.0
+      ],
+      "max": [
+        2.86,
+        -0.82,
+        1.24
+      ]
+    },
+    {
+      "name": "SkirtingBack",
+      "materials": [
+        "SkirtingMat"
+      ],
+      "min": [
+        -2.88,
+        2.86,
+        0.0
+      ],
+      "max": [
+        2.88,
+        2.88,
+        0.09
+      ]
+    },
+    {
+      "name": "SkirtingRight",
+      "materials": [
+        "SkirtingMat"
+      ],
+      "min": [
+        2.86,
+        -2.94,
+        0.0
+      ],
+      "max": [
+        2.88,
+        2.94,
+        0.09
+      ]
+    },
+    {
+      "name": "Sofa",
+      "materials": [
+        "FurnWalnut",
+        "SofaClothMat",
+        "SofaPlumpMat"
+      ],
+      "min": [
+        0.425,
+        -2.56,
+        0.0
+      ],
+      "max": [
+        1.875,
+        -1.84,
+        0.8
+      ]
+    },
+    {
+      "name": "SofaCushion",
+      "materials": [
+        "PlumMat"
+      ],
+      "min": [
+        1.34,
+        -2.3026,
+        0.389
+      ],
+      "max": [
+        1.7,
+        -2.0974,
+        0.751
+      ]
+    },
+    {
+      "name": "SofaThrow",
+      "materials": [
+        "ThrowWoolMat"
+      ],
+      "min": [
+        0.7375,
+        -2.613,
+        0.2224
+      ],
+      "max": [
+        1.2292,
+        -2.2918,
+        0.8236
+      ]
+    },
+    {
+      "name": "StickyNote_0",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        2.835,
+        0.9054,
+        1.8304
+      ],
+      "max": [
+        2.841,
+        1.0346,
+        1.9596
+      ]
+    },
+    {
+      "name": "StickyNote_1",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        2.835,
+        0.7665,
+        1.6915
+      ],
+      "max": [
+        2.841,
+        0.8935,
+        1.8185
+      ]
+    },
+    {
+      "name": "StickyNote_2",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        2.835,
+        0.8676,
+        1.5326
+      ],
+      "max": [
+        2.841,
+        0.9924,
+        1.6574
+      ]
+    },
+    {
+      "name": "StorageBox_0",
+      "materials": [
+        "RugBorderMat.001",
+        "CVMat.001"
+      ],
+      "min": [
+        2.4027,
+        -1.9173,
+        0.095
+      ],
+      "max": [
+        2.6373,
+        -1.6827,
+        0.295
+      ]
+    },
+    {
+      "name": "StorageBox_1",
+      "materials": [
+        "RugBorderMat.001",
+        "CVMat.001"
+      ],
+      "min": [
+        2.4038,
+        -1.5462,
+        0.095
+      ],
+      "max": [
+        2.6362,
+        -1.3138,
+        0.295
+      ]
+    },
+    {
+      "name": "TableBook_0",
+      "materials": [
+        "StickyMat"
+      ],
+      "min": [
+        -0.6,
+        -0.345,
+        0.34
+      ],
+      "max": [
+        -0.28,
+        -0.115,
+        0.38
+      ]
+    },
+    {
+      "name": "TableBook_1",
+      "materials": [
+        "ComputerMat"
+      ],
+      "min": [
+        -0.6027,
+        -0.3621,
+        0.38
+      ],
+      "max": [
+        -0.2773,
+        -0.0979,
+        0.41
+      ]
+    },
+    {
+      "name": "TableBook_2",
+      "materials": [
+        "BoxMat"
+      ],
+      "min": [
+        -0.6033,
+        -0.375,
+        0.41
+      ],
+      "max": [
+        -0.2767,
+        -0.085,
+        0.445
+      ]
+    },
+    {
+      "name": "TableLamp",
+      "materials": [
+        "FurnMushroom",
+        "FurnMushroomCap"
+      ],
+      "min": [
+        2.5889,
+        0.7239,
+        0.7198
+      ],
+      "max": [
+        2.8111,
+        0.9461,
+        1.02
+      ]
+    },
+    {
+      "name": "TableMug",
+      "materials": [
+        "ComputerMat"
+      ],
+      "min": [
+        0.4302,
+        -0.2329,
+        0.34
+      ],
+      "max": [
+        0.5698,
+        -0.1071,
+        0.425
+      ]
+    },
+    {
+      "name": "TablePlant",
+      "materials": [
+        "furniture_texture"
+      ],
+      "min": [
+        0.66,
+        -0.38,
+        0.34
+      ],
+      "max": [
+        0.8,
+        -0.24,
+        0.5
+      ]
+    },
+    {
+      "name": "TankFrame",
+      "materials": [
+        "ChairMat.002",
+        "GlassMat.001",
+        "GravelMat.001",
+        "ExtraPotMat.002",
+        "RugMat.001",
+        "StoneMat.001",
+        "ExtraLeafMat.001"
+      ],
+      "min": [
+        2.4,
+        -1.97,
+        0.66
+      ],
+      "max": [
+        2.8,
+        -1.23,
+        1.2
+      ]
+    },
+    {
+      "name": "TankStand",
+      "materials": [
+        "StandWalnut",
+        "FurnBlack"
+      ],
+      "min": [
+        2.37,
+        -2.01,
+        0.0
+      ],
+      "max": [
+        2.83,
+        -1.19,
+        0.66
+      ]
+    },
+    {
+      "name": "TankStandBook_0",
+      "materials": [
+        "BlanketMat"
+      ],
+      "min": [
+        2.435,
+        -1.2875,
+        0.358
+      ],
+      "max": [
+        2.585,
+        -1.2525,
+        0.558
+      ]
+    },
+    {
+      "name": "TankStandBook_1",
+      "materials": [
+        "ComputerMat"
+      ],
+      "min": [
+        2.435,
+        -1.326,
+        0.358
+      ],
+      "max": [
+        2.585,
+        -1.298,
+        0.538
+      ]
+    },
+    {
+      "name": "TankStandBook_2",
+      "materials": [
+        "BoxMat"
+      ],
+      "min": [
+        2.435,
+        -1.374,
+        0.358
+      ],
+      "max": [
+        2.585,
+        -1.334,
+        0.568
+      ]
+    },
+    {
+      "name": "TankStandBook_3",
+      "materials": [
+        "PlumMat"
+      ],
+      "min": [
+        2.435,
+        -1.411,
+        0.358
+      ],
+      "max": [
+        2.585,
+        -1.381,
+        0.548
+      ]
+    },
+    {
+      "name": "TankStandBook_4",
+      "materials": [
+        "ComputerMat"
+      ],
+      "min": [
+        2.435,
+        -1.4555,
+        0.358
+      ],
+      "max": [
+        2.585,
+        -1.4205,
+        0.558
+      ]
+    },
+    {
+      "name": "TeaSet",
+      "materials": [
+        "FurnWalnut",
+        "TeapotMat",
+        "MachineCreamMat"
+      ],
+      "min": [
+        -0.18,
+        -0.67,
+        0.34
+      ],
+      "max": [
+        0.34,
+        -0.33,
+        0.5716
+      ]
+    },
+    {
+      "name": "TrailingPlant",
+      "materials": [
+        "FurnPot",
+        "FurnSoil",
+        "FurnLeaf",
+        "FurnVine",
+        "FurnBud"
+      ],
+      "min": [
+        0.2783,
+        2.6312,
+        1.9697
+      ],
+      "max": [
+        0.4857,
+        2.7993,
+        2.2331
+      ]
+    },
+    {
+      "name": "WallBook_0",
+      "materials": [
+        "WallBookMat_0"
+      ],
+      "min": [
+        -1.28,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.2455,
+        2.83,
+        1.7306
+      ]
+    },
+    {
+      "name": "WallBook_1",
+      "materials": [
+        "WallBookMat_1"
+      ],
+      "min": [
+        -1.2435,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.2025,
+        2.83,
+        1.7251
+      ]
+    },
+    {
+      "name": "WallBook_2",
+      "materials": [
+        "WallBookMat_2"
+      ],
+      "min": [
+        -1.2005,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.1618,
+        2.83,
+        1.7456
+      ]
+    },
+    {
+      "name": "WallBook_3",
+      "materials": [
+        "WallBookMat_3"
+      ],
+      "min": [
+        -1.1598,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.1306,
+        2.83,
+        1.7555
+      ]
+    },
+    {
+      "name": "WallBook_4",
+      "materials": [
+        "WallBookMat_4"
+      ],
+      "min": [
+        -1.1286,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.0999,
+        2.83,
+        1.7504
+      ]
+    },
+    {
+      "name": "WallBook_5",
+      "materials": [
+        "WallBookMat_5"
+      ],
+      "min": [
+        -1.0979,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.0685,
+        2.83,
+        1.7263
+      ]
+    },
+    {
+      "name": "WallBook_6",
+      "materials": [
+        "WallBookMat_6"
+      ],
+      "min": [
+        -1.0665,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -1.03,
+        2.83,
+        1.7779
+      ]
+    },
+    {
+      "name": "WallBook_7",
+      "materials": [
+        "WallBookMat_7"
+      ],
+      "min": [
+        -1.028,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -0.9975,
+        2.83,
+        1.7356
+      ]
+    },
+    {
+      "name": "WallBook_8",
+      "materials": [
+        "WallBookMat_8"
+      ],
+      "min": [
+        -0.9955,
+        2.67,
+        1.55
+      ],
+      "max": [
+        -0.955,
+        2.83,
+        1.7863
+      ]
+    },
+    {
+      "name": "WallLampCap",
+      "materials": [
+        "LampBaseMat"
+      ],
+      "min": [
+        -1.702,
+        -3.002,
+        0.685
+      ],
+      "max": [
+        -1.578,
+        -2.878,
+        0.715
+      ]
+    },
+    {
+      "name": "WallLampGlass",
+      "materials": [
+        "LampShadeMat"
+      ],
+      "min": [
+        -1.688,
+        -2.988,
+        0.545
+      ],
+      "max": [
+        -1.592,
+        -2.892,
+        0.685
+      ]
+    },
+    {
+      "name": "WallLampMount",
+      "materials": [
+        "LampBaseMat"
+      ],
+      "min": [
+        -1.702,
+        -3.002,
+        0.52
+      ],
+      "max": [
+        -1.578,
+        -2.878,
+        0.545
+      ]
+    },
+    {
+      "name": "WateringCan",
+      "materials": [
+        "WateringCanMat.001"
+      ],
+      "min": [
+        -0.3197,
+        -2.5934,
+        0.0
+      ],
+      "max": [
+        0.0597,
+        -2.1466,
+        0.27
+      ]
+    },
+    {
+      "name": "WhiteboardFrame",
+      "materials": [
+        "WhiteboardFrameMat"
+      ],
+      "min": [
+        2.85,
+        0.37,
+        1.17
+      ],
+      "max": [
+        2.88,
+        1.93,
+        2.18
+      ]
+    },
+    {
+      "name": "WhiteboardMarker",
+      "materials": [
+        "InkMat"
+      ],
+      "min": [
+        2.81,
+        1.29,
+        1.18
+      ],
+      "max": [
+        2.83,
+        1.41,
+        1.2
+      ]
+    },
+    {
+      "name": "WhiteboardSmile",
+      "materials": [
+        "InkMat"
+      ],
+      "min": [
+        2.836,
+        0.5805,
+        1.3525
+      ],
+      "max": [
+        2.84,
+        0.6173,
+        1.4221
+      ]
+    },
+    {
+      "name": "WhiteboardSurface",
+      "materials": [
+        "WhiteboardMat"
+      ],
+      "min": [
+        2.842,
+        0.4,
+        1.2
+      ],
+      "max": [
+        2.85,
+        1.9,
+        2.15
+      ]
+    },
+    {
+      "name": "WhiteboardText",
+      "materials": [
+        "InkMat"
+      ],
+      "min": [
+        2.836,
+        1.279,
+        1.4372
+      ],
+      "max": [
+        2.84,
+        1.6517,
+        1.9329
+      ]
+    },
+    {
+      "name": "WhiteboardTray",
+      "materials": [
+        "WhiteboardFrameMat"
+      ],
+      "min": [
+        2.79,
+        0.7,
+        1.16
+      ],
+      "max": [
+        2.85,
+        1.6,
+        1.18
+      ]
+    },
+    {
+      "name": "WindowFrame",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.81,
+        -1.21,
+        0.96
+      ],
+      "max": [
+        2.88,
+        0.01,
+        1.01
+      ]
+    },
+    {
+      "name": "WindowFrameSide_0",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.81,
+        -1.21,
+        1.0
+      ],
+      "max": [
+        2.88,
+        -1.15,
+        2.15
+      ]
+    },
+    {
+      "name": "WindowFrameSide_1",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.81,
+        -0.05,
+        1.0
+      ],
+      "max": [
+        2.88,
+        0.01,
+        2.15
+      ]
+    },
+    {
+      "name": "WindowFrameTop",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.81,
+        -1.21,
+        2.15
+      ],
+      "max": [
+        2.88,
+        0.01,
+        2.2
+      ]
+    },
+    {
+      "name": "WindowGlass",
+      "materials": [
+        "WindowGlassMat"
+      ],
+      "min": [
+        2.86,
+        -1.15,
+        1.0
+      ],
+      "max": [
+        2.88,
+        -0.05,
+        2.15
+      ]
+    },
+    {
+      "name": "WindowMullion",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.83,
+        -0.62,
+        1.0
+      ],
+      "max": [
+        2.87,
+        -0.58,
+        2.15
+      ]
+    },
+    {
+      "name": "WindowSill",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.69,
+        -1.25,
+        0.96
+      ],
+      "max": [
+        2.89,
+        0.05,
+        1.0
+      ]
+    },
+    {
+      "name": "WindowTransom",
+      "materials": [
+        "WindowFrameMat"
+      ],
+      "min": [
+        2.83,
+        -1.15,
+        1.675
+      ],
+      "max": [
+        2.87,
+        -0.05,
+        1.715
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+# Khalil Al Zumot
+
+> Khalil Al Zumot is an operations leader in Amman, Jordan, with over 14 years in automation, RevOps, financial planning and e-commerce. See his work and CV.
+
+I connect people, processes, and technology to make work work better. With over 14 years in operations, I turn complex challenges into practical systems, clearer decisions, and room to grow.
+
+- Location: Amman, Jordan
+- Languages: English (fluent), Arabic (native)
+- Email: kzumot.7@gmail.com
+- GitHub: https://github.com/Triple0cta
+- LinkedIn: https://www.linkedin.com/in/khalilzumot
+- Website: https://triple0cta.github.io/
+
+## Experience
+
+- Head of Agency Operations, AdKings Agency (FEB 2022 — OCT 2025): Led daily operations, financial planning, automation, and performance reporting. Built an API-connected operations dashboard and documented departmental SOPs. Result: 30% reduction in indirect costs.
+- Digital Operations Manager, Kharabeesh (JAN 2018 — APR 2021): Developed LINE LIVE revenue strategies, expanded KPI tracking, and improved digital performance reporting and team processes. Result: 87% revenue increase within six months of launch.
+- Website Operations Manager, Middle East Internet Group (MAR 2015 — SEP 2017): Managed multi-channel acquisition, forecasting, inventory, and conversion optimization. Integrated operational systems through APIs. Result: 30% growth in organic orders.
+- Premium Content Operations, Souq.com (MAR 2013 — MAR 2015): Promoted within a month to lead the products catalog. Coordinated content listing and pricing for the first White Friday, and managed departments and freelancers to deliver content a week ahead. Result: 1 million products listed in 6 months.
+- Retail Merchandiser, Nokia (JAN 2010 — JAN 2013): Monitored market share and product pricing, supported merchandising, and provided technical support and software solutions.
+
+## Case studies
+
+### Connecting the moving parts. (ADKINGS AGENCY)
+
+Improve visibility, coordination, and efficiency across company operations. Connected administration and finance through APIs, created an operations dashboard, standardized departmental processes, and tracked workload and utilization. The CV reports a 30% reduction in indirect costs, a 90% effective rate for automation and scorecard reporting, and 80–90% OKR achievement.
+
+### Turning engagement into growth. (KHARABEESH)
+
+Build sustainable revenue and measure performance for LINE LIVE. Diversified revenue streams and broadened KPIs to include retention, session duration, and acquisition cost. Used digital marketing and engagement tactics to support performance. The CV reports 87% revenue growth within six months of launch and 90,000 daily active users.
+
+### Making commerce click. (MIDDLE EAST INTERNET GROUP)
+
+Improve acquisition quality, forecasting, and inventory efficiency. Coordinated PPC, SEO, affiliates, email, and social channels. Analyzed market data, monitored demand, and built an integrated inventory system. The CV reports 92% forecasting accuracy, 30% growth in organic orders, and an increase in inventory turnover from 60% to 80%.
+
+## Skills
+
+- Operations & strategy: Strategic planning, Process optimization, OKRs & KPIs, SOPs, Team leadership
+- Automation & intelligence: Workflow automation, API integration, Revenue operations (RevOps), Dashboard development, Power BI, SQL (basic)
+- Finance & growth: P&L management, Financial forecasting, Budget management
+- The everyday toolkit: ClickUp, Monday.com, Asana, Notion, Airtable, Xero, QuickBooks, Google Analytics, Mixpanel
