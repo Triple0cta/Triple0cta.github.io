@@ -3,6 +3,12 @@
 export const siteUrl = 'https://tripleocta.dpdns.org';
 export const cvUrl = './Khalil%20Al%20Zumot%20CV-2026_compressed.pdf';
 // Khalil's own profiles; demo: true marks a placeholder link.
+export const chessUrl = 'https://www.chess.com/member/kzumot';
+// Notion lets only the /ebd/ address of a public page load inside a frame.
+export const techStack = {
+  url: 'https://energetic-wash-4ed.notion.site/Khalil-Tech-Stack-4c85fd55df374a42bb512548a47c2a85',
+  frame: 'https://energetic-wash-4ed.notion.site/ebd/4c85fd55df374a42bb512548a47c2a85',
+};
 export const links = {
   github: { label: 'GitHub', url: 'https://github.com/Triple0cta', demo: false },
   linkedin: { label: 'LinkedIn', url: 'https://www.linkedin.com/in/khalilzumot', demo: false },

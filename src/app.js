@@ -1,4 +1,4 @@
-import { profile, rooms, skills, experience, cvUrl } from './data.js';
+import { profile, rooms, skills, experience, cvUrl, chessUrl } from './data.js';
 import { allProjects as projects } from './projects.js';
 import { readProgress, discover, percentage, saveProgress } from './progress.js';
 import { canRenderWorld, mountWorld } from './world3d.js';
@@ -118,7 +118,7 @@ function showCvPanel() {
 
 /** The coffee-table chess puzzles, in the shared panel. */
 function showChessPanel() {
-  showPanel('THE COFFEE TABLE / A QUICK GAME', 'Your move.', '<p class="dialog-lead">A few short checkmate puzzles. Click or tap a piece and then a square, drag it, or use the arrow keys with Enter.</p><div id="chess-root"></div>');
+  showPanel('THE COFFEE TABLE / A QUICK GAME', 'Your move.', '<p class="dialog-lead">Five checkmate puzzles, and they bite. Click or tap a piece and then a square, drag it, or use the arrow keys with Enter.</p><div id="chess-root"></div><div class="chess-invite"><p><strong>Solved them all?</strong> Now play me. Challenge me if you dare.</p><a class="button" href="' + chessUrl + '" target="_blank" rel="noopener">Add me on Chess.com ↗</a></div>');
   mountChess($('#chess-root'), { onSolved: () => notification('Checkmate', 'Nicely played.') });
 }
 

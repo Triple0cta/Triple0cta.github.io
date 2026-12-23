@@ -1,15 +1,16 @@
 /**
  * The coffee-table chess puzzles: a small 2D board in a panel. White always
- * moves; mate-in-one accepts any mating move, mate-in-two follows a set first
- * move and reply, then accepts any mate. No castling or en passant (the
+ * moves. Each puzzle follows a set line of moves and replies (white's are the
+ * only ones that force mate in time), then accepts any mate. No castling or en passant (the
  * puzzles never need them); pawns promote to queens.
  */
 
 export const PUZZLES = [
-  { title: 'Mate in one', hint: 'The back rank is weak.', fen: '6k1/5ppp/8/8/8/8/8/R5K1' },
-  { title: 'Mate in one', hint: 'An early queen raid.', fen: 'r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR' },
-  { title: 'Mate in one', hint: 'King and queen work together.', fen: 'k7/8/1K6/8/8/7Q/8/8' },
-  { title: 'Mate in two', hint: 'Give something big away first.', fen: '5r1k/6pp/7N/3Q4/8/8/8/6K1', line: ['d5g8', 'f8g8'] },
+  { title: 'Mate in two', hint: 'The back rank is guarded only once.', fen: '4kb1r/p2n1ppp/4q3/4p1B1/4P3/1Q6/PPP2PPP/2KR4', line: ['b3b8', 'd7b8'] },
+  { title: 'Mate in two', hint: 'The black king has nowhere to run.', fen: '2kr3r/pp1n1ppp/2p5/8/5B2/5Q2/4BPPP/6K1', line: ['f3c6', 'b7c6'] },
+  { title: 'Mate in three', hint: 'A knight can finish what a queen starts.', fen: 'r4rk1/5Npp/8/3Q4/8/8/6PP/6K1', line: ['f7h6', 'g8h8', 'd5g8', 'f8g8'] },
+  { title: 'Mate in three', hint: 'Pull the king into the open.', fen: 'rnb1kb1r/pp3ppp/2p5/4q3/4n3/3Q4/PPPB1PPP/2KR1BNR', line: ['d3d8', 'e8d8', 'd2g5', 'd8c7'] },
+  { title: 'Mate in two', hint: 'No check needed. Leave black without a good move.', fen: 'kbK5/pp6/1P6/8/8/8/8/R7', line: ['a1a6', 'b7a6'] },
 ];
 
 const NAMES = { k: 'king', q: 'queen', r: 'rook', b: 'bishop', n: 'knight', p: 'pawn' };
@@ -184,7 +185,7 @@ export function mountChess(root, { onSolved = () => {} } = {}) {
     if (!isLegal(board, from, to)) { say('That move isn\'t allowed. Try another.', 'wrong'); return draw(); }
     const line = puzzle.line || [];
     if (step < line.length) {
-      if (moveName(from, to) !== line[step]) { say('Not quite. Look for a forcing move.', 'wrong'); return draw(); }
+      if (moveName(from, to) !== line[step]) { say('Not quite. Try another idea.', 'wrong'); return draw(); }
       board = play(board, from, to);
       draw();
       busy = true;
@@ -193,7 +194,7 @@ export function mountChess(root, { onSolved = () => {} } = {}) {
         board = play(board, squareIndex(reply.slice(0, 2)), squareIndex(reply.slice(2)));
         step += 2;
         busy = false;
-        say(`Good. Black replies ${reply.slice(0, 2)} to ${reply.slice(2)}. Now finish it.`);
+        say(`Good. Black replies ${reply.slice(0, 2)} to ${reply.slice(2)}. ${step < line.length ? 'Keep going.' : 'Now finish it.'}`);
         draw();
       }, 600);
       return;

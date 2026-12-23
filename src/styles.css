@@ -171,6 +171,7 @@ html,body{height:100%;overflow:hidden}
 .chess-square,.chess-ghost{color:var(--ink)}
 .chess-square.is-selected{background:var(--yellow);box-shadow:inset 0 0 0 3px var(--ink)}.chess-square.is-target::after{content:"";position:absolute;width:26%;height:26%;border-radius:50%;background:#27282055}.chess-square:focus-visible{outline:3px solid #2c7890;outline-offset:-3px;z-index:1}
 .chess-ghost{position:absolute;left:0;top:0;font-size:clamp(28px,8.6vw,46px);pointer-events:none;z-index:2}
+.chess-invite{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;max-width:min(440px,62dvh);margin:28px auto 0;padding-top:20px;border-top:1px solid var(--glass-line)}.chess-invite p{flex:1 1 180px;margin:0}
 .chess-status{min-height:24px;margin-top:16px;font-weight:700;font-size:14px}.chess-status[data-tone=right]{color:#2f6b2a}.chess-status[data-tone=wrong]{color:#9a3b1f}
 /* Articles and case studies: on the computer, in the archive, and as their own pages. */
 .article-card{display:grid;gap:8px;width:100%;text-align:left;border-radius:4px}.article-card:hover{background:var(--yellow)}.article-card strong{font-family:var(--display);font-size:21px}
@@ -196,7 +197,8 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 .computer-icon:nth-child(3){--tile:#f55f73}
 .computer-icon:nth-child(4){--tile:#62c3c0}
 .computer-icon:nth-child(5){--tile:#ff9247}
-.computer-icon:nth-child(6){--tile:#a98fe0}
+.computer-icon:nth-child(6){--tile:#8ccf7e}
+.computer-icon:nth-child(7){--tile:#a98fe0}
 .computer-icon>span:first-child,.computer-icon:hover>span:first-child,.computer-icon:focus-visible>span:first-child{color:var(--hud-ink);background:var(--tile)}
 .computer-icon-label{padding:2px 8px;border-radius:6px;background:#211c16cc}
 .computer-zoom{display:none;right:36px;font-size:24px;line-height:1}
@@ -261,6 +263,7 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 :is(#detail-dialog,.computer-window,.direct-view) .tag{padding:6px 12px}
 :is(#detail-dialog,.computer-window,.direct-view) :is(.case-metric,.tldr){border-radius:16px}
 .computer-pdf{border:0;border-radius:14px}
+.computer-body:has(>.computer-notion){display:flex;flex-direction:column}.computer-notion{flex:1;height:auto;background:none}
 :is(#detail-dialog,.computer-window,.direct-view) :focus-visible{outline-color:#8fe3f5}
 #detail-dialog .chess-status[data-tone=right]{color:#b4e8a4}#detail-dialog .chess-status[data-tone=wrong]{color:#ffbfa6}
 /* What stays yellow or paper keeps dark text. */

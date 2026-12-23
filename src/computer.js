@@ -3,7 +3,7 @@
  * reach Khalil, the blog and his profiles. Render functions return HTML
  * strings so they can be tested in Node; mountComputer wires them to the page.
  */
-import { profile, experience, skills, cvUrl, links } from './data.js';
+import { profile, experience, skills, cvUrl, links, techStack } from './data.js';
 import { allProjects } from './projects.js';
 import { articles } from './content.js';
 import { esc, renderBlog, renderArticle } from './articles.js';
@@ -14,11 +14,12 @@ export const APPS = [
   { id: 'blog', label: 'Blog', icon: '✎' },
   { id: 'github', label: 'GitHub', icon: '⌥' },
   { id: 'linkedin', label: 'LinkedIn', icon: 'in' },
+  { id: 'stack', label: 'Tech stack', icon: '▦' },
   { id: 'games', label: 'Games', icon: '♞' },
 ];
 
 /** The discovery each app awards when it is opened. */
-export const APP_AWARDS = { cv: 'cv', mail: 'contact', blog: 'library', github: 'library', linkedin: 'library', games: 'library' };
+export const APP_AWARDS = { cv: 'cv', mail: 'contact', blog: 'library', github: 'library', linkedin: 'library', stack: 'library', games: 'library' };
 
 export function renderDesktop() {
   const icons = APPS.map(app => `<button class="computer-icon" data-app="${app.id}" aria-label="Open ${esc(app.label)}"><span aria-hidden="true">${esc(app.icon)}</span><span class="computer-icon-label">${esc(app.label)}</span></button>`).join('');
@@ -38,15 +39,19 @@ function mailBody() {
   return `<p class="dialog-lead">Have an operational puzzle or an idea worth exploring? Let's talk.</p>${row(`mailto:${esc(profile.email)}`, 'EMAIL', profile.email)}${row(`tel:${esc(profile.phone)}`, 'PHONE', profile.phone)}<p class="dialog-meta">${esc(profile.location)}</p><p class="computer-status" role="status" aria-live="polite"></p>`;
 }
 
+const urlBar = url => `<div class="computer-urlbar"><span class="computer-url">${esc(url.replace(/^https:\/\//, ''))}</span><a class="button primary" href="${esc(url)}" target="_blank" rel="noopener">Open in new tab ↗</a></div>`;
+
+/** Khalil's public Notion page, live in a frame. */
+const stackBody = () => `${urlBar(techStack.url)}<iframe src="${esc(techStack.frame)}" class="computer-pdf computer-notion" title="Khalil's tech stack, a Notion page"></iframe>`;
+
 // Both sites refuse to be framed, so the laptop shows its own preview: GitHub's
 // public profile and repositories (filled in by mountComputer), LinkedIn as a card.
 function linkBody(link, id) {
   const note = link.demo ? '<p class="computer-demo">demo link — the real one is coming</p>' : '';
-  const bar = `<div class="computer-urlbar"><span class="computer-url">${esc(link.url.replace(/^https:\/\//, ''))}</span><a class="button primary" href="${esc(link.url)}" target="_blank" rel="noopener">Open in new tab ↗</a></div>`;
   const preview = id === 'github'
     ? `<div class="computer-preview" data-github="${esc(link.url.split('/').pop())}"><p class="dialog-meta">Loading the profile…</p></div>`
     : `<div class="computer-preview computer-linkedin"><span class="computer-avatar" aria-hidden="true">KZ</span><div><h3>${esc(profile.name)}</h3><p class="role">${esc(profile.role)}</p><p class="dialog-meta">${esc(profile.location)}</p></div></div>`;
-  return `${bar}${note}${preview}`;
+  return `${urlBar(link.url)}${note}${preview}`;
 }
 
 /** GitHub's public profile and latest repositories, as HTML; '' when the API is unreachable. */
@@ -81,7 +86,7 @@ function gamesBody(board = Array(9).fill(''), status = 'Your move: you are X.') 
 export function renderApp(id, { pdfInline = false } = {}) {
   const app = APPS.find(item => item.id === id);
   if (!app) return '';
-  const body = { cv: () => cvBody(pdfInline), mail: mailBody, blog: () => renderBlog(articles), github: () => linkBody(links.github, 'github'), linkedin: () => linkBody(links.linkedin, 'linkedin'), games: () => gamesBody() }[id]();
+  const body = { cv: () => cvBody(pdfInline), mail: mailBody, blog: () => renderBlog(articles), github: () => linkBody(links.github, 'github'), linkedin: () => linkBody(links.linkedin, 'linkedin'), stack: stackBody, games: () => gamesBody() }[id]();
   return `<section class="computer-window" aria-labelledby="computer-app-title"><div class="computer-titlebar"><button class="computer-back" data-computer-back aria-label="Back to desktop" aria-describedby="computer-app-title">←</button><h3 id="computer-app-title">${esc(app.label)}</h3></div><div class="computer-body">${body}</div></section>`;
 }
 
