@@ -383,7 +383,7 @@ export async function mountWorld({ container, onDiscover = () => {}, onHint = ()
   const screenNode = model.getObjectByName('ComputerScreen');
   const tankNode = model.getObjectByName('FishTankOuter');
 
-  const sound = createSound();
+  const sound = createSound(container);
   const effects = createEffects({ scene, model, camera, container, markers, sound, objects: geometry.objects, cat });
   const bubbles = createBubbles({ container, place: effects.place, sound });
   const coffeeMarker = markers.find(marker => marker.interactionType === 'coffee');
@@ -926,7 +926,8 @@ export async function mountWorld({ container, onDiscover = () => {}, onHint = ()
     if (touches.size < 2) pinch = null;
   };
   const onWindowResize = () => applySize();
-  const resizeObserver = window.ResizeObserver ? new ResizeObserver(onWindowResize) : null;
+  // Also fires when the studio is hidden for the Portfolio view: the music stops there.
+  const resizeObserver = window.ResizeObserver ? new ResizeObserver(() => { onWindowResize(); sound.updateMusic(); }) : null;
   resizeObserver?.observe(container);
 
   renderer.domElement.addEventListener('keydown', onKeyDown);
@@ -1089,6 +1090,7 @@ export async function mountWorld({ container, onDiscover = () => {}, onHint = ()
     renderer.domElement.removeEventListener('pointercancel', onTouchUp);
     renderer.domElement.removeEventListener('wheel', onWheel);
     renderer.domElement.removeEventListener('webglcontextrestored', onContextRestored);
+    sound.dispose();
     effects.dispose();
     bubbles.dispose();
     muteButton.remove();
@@ -1136,6 +1138,7 @@ export async function mountWorld({ container, onDiscover = () => {}, onHint = ()
       wake();
     },
     atTank,
+    musicPlaying: () => sound.musicPlaying,
     screenRect,
     cat,
     // Seconds into making a coffee, or null.

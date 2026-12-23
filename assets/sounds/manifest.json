@@ -234,6 +234,18 @@
    "lufs_max": -15,
    "loop": false,
    "ok": true
+  },
+  {
+   "name": "lofi",
+   "file": "lofi.mp3",
+   "files": [
+    "lofi.mp3"
+   ],
+   "sound": "bed/warm",
+   "dur_s": 91.92,
+   "lufs_max": -31.5,
+   "loop": true,
+   "ok": true
   }
  ]
 }

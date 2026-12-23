@@ -10,11 +10,23 @@ import * as THREE from 'three';
 const SOUND_DIR = './assets/sounds/';
 const MUTE_KEY = 'khalil-world-muted';
 
-/** Plays the clips listed in docs/SOUNDS.md; silent until the first click or tap, and when muted. */
-export function createSound() {
+/** Plays the clips listed in docs/SOUNDS.md; silent until the first click or tap, and when muted. The music plays while `container` is on screen. */
+export function createSound(container) {
   const cache = new Map();
   let muted = false;
   try { muted = localStorage.getItem(MUTE_KEY) === '1'; } catch { /* private mode: sound stays on */ }
+  // Its low level (20%) is in the file itself: iPhones ignore the volume set here.
+  const music = new Audio();
+  music.loop = true;
+  const updateMusic = () => {
+    if (muted || document.hidden || !container.clientWidth) { music.pause(); return; }
+    // Browsers allow sound only after a click, tap or key: until then there is nothing to load.
+    if (!music.paused || navigator.userActivation?.hasBeenActive === false) return;
+    if (!music.src) music.src = `${SOUND_DIR}lofi.mp3`;
+    music.play().catch(() => {});
+  };
+  const cues = [[window, 'pointerup'], [window, 'keydown'], [document, 'visibilitychange']];
+  for (const [target, type] of cues) target.addEventListener(type, updateMusic);
   return {
     play(name, volume = 0.6) {
       if (muted) return;
@@ -34,6 +46,13 @@ export function createSound() {
       muted = value;
       try { localStorage.setItem(MUTE_KEY, value ? '1' : '0'); } catch { /* not saved */ }
       if (value) for (const clip of cache.values()) clip.pause();
+      updateMusic();
+    },
+    updateMusic,
+    get musicPlaying() { return !music.paused; },
+    dispose() {
+      for (const [target, type] of cues) target.removeEventListener(type, updateMusic);
+      music.pause();
     },
   };
 }
