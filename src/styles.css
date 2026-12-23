@@ -237,7 +237,7 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 :root{--glass:#2b201d;--glass-text:#fff8ec;--glass-soft:#f1e6d8;--glass-line:#ffffff2e;--glass-inset:#ffffff17;--glass-rim:inset 0 0 0 1px #ffffff47,inset 1.5px 1.5px 1px -.5px #ffffffbf,inset -1.5px -1.5px 1px -.5px #ffffff47,inset 0 0 26px #ffffff1f}
 @supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){@media not (prefers-reduced-transparency:reduce){:root{--glass:linear-gradient(160deg,#4a383040,#1c141859 40%,#1c141873)}}}
 #detail-dialog,.toast,.world-bubble,.computer-window{border:0;color:var(--glass-text);background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.5) brightness(.5);backdrop-filter:blur(8px) saturate(1.5) brightness(.5) var(--lens,);box-shadow:var(--glass-rim),0 24px 60px -12px #000000b3,0 4px 14px #0003}
-#detail-dialog,.computer-window{--ink:var(--glass-text);--hud-ink:var(--glass-text);--muted:var(--glass-soft);--line:var(--glass-line);--paper:var(--glass-inset);scrollbar-color:#ffffff59 transparent}
+#detail-dialog,.computer-window,.direct-view{--ink:var(--glass-text);--hud-ink:var(--glass-text);--muted:var(--glass-soft);--line:var(--glass-line);--paper:var(--glass-inset);scrollbar-color:#ffffff59 transparent}
 /* The glass stays still; only the text scrolls. */
 #detail-dialog{border-radius:30px;overflow:hidden}
 #detail-dialog[open]{display:flex;flex-direction:column}
@@ -255,18 +255,18 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 .dialog-bar button,.computer:has(.computer-window) .computer-close,.computer-back{border:0;background:#ffffff2b;color:var(--glass-text);box-shadow:inset 0 0 0 1px #ffffff47,inset 1px 1px 1px #ffffffa6}
 .dialog-bar button{width:44px;height:44px}.computer-back{height:44px;border-radius:50%}
 /* Inside: thinner glass for the small cards, pills for buttons and tags. */
-:is(#detail-dialog,.computer-window) :is(.dialog-lead,.dialog-meta,.project-label,.role,.source-note,.timeline p,.case-section p,.library-card p,.badge,small){color:var(--glass-soft)}
-:is(#detail-dialog,.computer-window) :is(.skill-group,.library-card,.contact-links a,.drawer,.badge,.computer-contact a,.computer-preview,.computer-repos li,.game-cell,.computer-copy-field){background:var(--glass-inset);border:1px solid var(--glass-line);border-radius:16px;color:inherit}
-:is(#detail-dialog,.computer-window) :is(.button,.tag,.metric-pill,.coming-soon,.computer-urlbar){background:#ffffff26;border:0;border-radius:999px;color:inherit;box-shadow:inset 0 0 0 1px #ffffff47}
-:is(#detail-dialog,.computer-window) .tag{padding:6px 12px}
-:is(#detail-dialog,.computer-window) :is(.case-metric,.tldr){border-radius:16px}
+:is(#detail-dialog,.computer-window,.direct-view) :is(.dialog-lead,.dialog-meta,.project-label,.role,.source-note,.timeline p,.case-section p,.library-card p,.badge,small){color:var(--glass-soft)}
+:is(#detail-dialog,.computer-window,.direct-view) :is(.skill-group,.library-card,.contact-links a,.drawer,.badge,.computer-contact a,.computer-preview,.computer-repos li,.game-cell,.computer-copy-field){background:var(--glass-inset);border:1px solid var(--glass-line);border-radius:16px;color:inherit}
+:is(#detail-dialog,.computer-window,.direct-view) :is(.button,.tag,.metric-pill,.coming-soon,.computer-urlbar){background:#ffffff26;border:0;border-radius:999px;color:inherit;box-shadow:inset 0 0 0 1px #ffffff47}
+:is(#detail-dialog,.computer-window,.direct-view) .tag{padding:6px 12px}
+:is(#detail-dialog,.computer-window,.direct-view) :is(.case-metric,.tldr){border-radius:16px}
 .computer-pdf{border:0;border-radius:14px}
-:is(#detail-dialog,.computer-window) :focus-visible{outline-color:#8fe3f5}
+:is(#detail-dialog,.computer-window,.direct-view) :focus-visible{outline-color:#8fe3f5}
 #detail-dialog .chess-status[data-tone=right]{color:#b4e8a4}#detail-dialog .chess-status[data-tone=wrong]{color:#ffbfa6}
 /* What stays yellow or paper keeps dark text. */
-:is(#detail-dialog,.computer-window) :is(.button.primary,.case-metric,.badge.unlocked,.tldr,th,.computer-demo,.computer-avatar,.chess-board,[aria-pressed=true],.article-card:hover,.contact-links a:hover,.computer-contact a:hover){--ink:#272820;--hud-ink:#211c16;--muted:#4a4238;--glass-soft:#4a4238;color:#272820}
-:is(#detail-dialog,.computer-window) :is(.button.primary,[aria-pressed=true],.contact-links a:hover,.computer-contact a:hover){background:var(--yellow)}
-:is(#detail-dialog,.computer-window) .badge.unlocked{background:#ffe695}
+:is(#detail-dialog,.computer-window,.direct-view) :is(.button.primary,.case-metric,.badge.unlocked,.tldr,th,.computer-demo,.computer-avatar,.chess-board,[aria-pressed=true],.article-card:hover,.contact-links a:hover,.computer-contact a:hover){--ink:#272820;--hud-ink:#211c16;--muted:#4a4238;--glass-soft:#4a4238;color:#272820}
+:is(#detail-dialog,.computer-window,.direct-view) :is(.button.primary,[aria-pressed=true],.contact-links a:hover,.computer-contact a:hover){background:var(--yellow)}
+:is(#detail-dialog,.computer-window,.direct-view) .badge.unlocked{background:#ffe695}
 @media(max-width:540px){.computer-window{border-radius:0;box-shadow:none}#detail-dialog{border-radius:26px}}
 @media(prefers-reduced-motion:no-preference){#detail-dialog[open]{animation:glass-in .42s cubic-bezier(.2,1.3,.35,1)}}
 @keyframes glass-in{from{opacity:0;transform:scale(.94) translateY(14px)}}
@@ -288,3 +288,14 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 .hud-hidden li:not(.done){opacity:.9}
 .hud-hidden li.done .hud-check{border-color:var(--hud-yellow);background:var(--hud-yellow);color:#211c16}
 @media(max-width:780px){.hud-card{border-radius:16px}.hud-portrait{border-radius:12px}}
+/* The Portfolio view: glass panels over a still of the room, which stays put while they scroll. */
+.game .direct-view{align-content:start;gap:20px;padding:20px max(20px,calc(50% - 590px)) 40px;color:var(--glass-text);background:linear-gradient(#120a1459,#120a1459),#17101c url('../assets/share.jpg') 50% 50%/cover}
+.direct-intro,.direct-links button,.direct-story{border:0;border-radius:26px;color:inherit;background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.5) brightness(.5);backdrop-filter:blur(8px) saturate(1.5) brightness(.5);box-shadow:var(--glass-rim),0 6px 18px -4px #00000080}
+.direct-intro{padding:36px}
+.direct-links button{border-radius:20px}.direct-links button:hover{background:#ffffff2e}
+.direct-links button>span{color:var(--hud-yellow)}.direct-links button>small{font-size:12px}
+.direct-story{padding:8px 36px 32px}.direct-story h2{margin-top:32px}
+.direct-story .project-label{font-size:11px}
+.direct-view #back-to-room{position:sticky;top:0;z-index:2;grid-column:1/-1;justify-self:start;min-height:44px;padding:0 20px;background:#1c1418b3;-webkit-backdrop-filter:blur(8px) brightness(.5);backdrop-filter:blur(8px) brightness(.5);box-shadow:var(--glass-rim),0 6px 18px -4px #00000080}
+.direct-view #back-to-room:hover{background:#4a3830e6}
+@media(max-width:780px){.game .direct-view{padding:14px 14px 28px;gap:14px}.direct-intro{padding:24px}.direct-story{padding:0 22px 24px}}

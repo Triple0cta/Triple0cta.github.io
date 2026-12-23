@@ -268,7 +268,8 @@ computerDialog.addEventListener('wheel', event => {
 }, { passive: false });
 async function openComputer() {
   if (computerDialog.open) return;
-  await window.portfolioStudio?.flyToScreen?.();
+  // From the Portfolio view the room is hidden, so there is no screen to fly to: it opens as a plain window.
+  if (!$('#exploration-view').hidden) await window.portfolioStudio?.flyToScreen?.();
   computer.open();
   pinComputer();
 }
@@ -346,13 +347,14 @@ function setMode(mode) {
   const explore = mode === 'explore';
   $('#exploration-view').hidden = !explore;
   $('#direct-view').hidden = explore;
+  // The button just used is hidden now, so the keyboard moves to its counterpart.
+  $(explore ? '#hud-toggle-2d3d' : '#back-to-room')?.focus({ preventScroll: true });
 }
 
 // HUD bottom row buttons
-$('#hud-toggle-2d3d')?.addEventListener('click', () => {
-  const is3D = !$('#exploration-view').hidden;
-  setMode(is3D ? 'portfolio' : 'explore');
-});
+$('#hud-toggle-2d3d').addEventListener('click', () => setMode('portfolio'));
+// Optional: for some minutes after an update a browser can hold the older page with this newer script.
+$('#back-to-room')?.addEventListener('click', () => setMode('explore'));
 $('#hud-hidden-discoveries').addEventListener('click', event => {
   const card = $('#hud-hidden-card');
   card.hidden = !card.hidden;
