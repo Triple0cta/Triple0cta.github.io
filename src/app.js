@@ -4,6 +4,7 @@ import { readProgress, discover, percentage, saveProgress } from './progress.js'
 import { canRenderWorld, mountWorld } from './world3d.js';
 import { mountComputer } from './computer.js';
 import { mountChess } from './chess.js';
+import { mountGlass } from './glass.js';
 import { articles, stories } from './content.js';
 import { renderBinders, renderDrawers, renderArticle, draftTag } from './articles.js';
 
@@ -103,7 +104,7 @@ function showPanel(kicker, title, content) {
   $('#dialog-kicker').textContent = kicker;
   $('#dialog-content').innerHTML = `<h2 id="dialog-title" tabindex="-1">${title}</h2>${content}`;
   if (!dialog.open) dialog.showModal();
-  dialog.scrollTop = 0;
+  $('#dialog-content').scrollTop = 0;
   $('#dialog-title').focus({ preventScroll: true });
 }
 function cvLink() { return `<a class="button primary cv-download" href="${cvUrl}" download>Download my CV ↓</a>`; }
@@ -195,6 +196,7 @@ document.addEventListener('click', event => {
   if (event.target.closest('[data-action="cv"]')) showCvPanel();
   if (event.target.closest('[data-action="chess"]')) showChessPanel();
 });
+mountGlass([dialog, $('#toast')]);
 const computer = mountComputer({
   dialog: $('#computer'),
   screen: $('#computer-screen'),

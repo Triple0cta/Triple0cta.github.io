@@ -233,3 +233,43 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 /* Results such as "70% to 20%" stay on one line, and drop below the text when there is no room beside it. */
 .panel-project,.case-metric{flex-wrap:wrap}.panel-project{row-gap:8px}.case-metric{row-gap:6px}.panel-project>div{flex:1 1 170px}.case-metric span{flex:1 1 90px}:is(.panel-project .metric,.case-metric strong){white-space:nowrap}
 .hud-hidden ul{padding-right:10px}
+/* Glass pop-ups: the cards, the message at the bottom, the avatar's bubble and the computer's app windows. src/glass.js bends their rim. */
+:root{--glass:#2b201d;--glass-text:#fff8ec;--glass-soft:#f1e6d8;--glass-line:#ffffff2e;--glass-inset:#ffffff17;--glass-rim:inset 0 0 0 1px #ffffff47,inset 1.5px 1.5px 1px -.5px #ffffffbf,inset -1.5px -1.5px 1px -.5px #ffffff47,inset 0 0 26px #ffffff1f}
+@supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){@media not (prefers-reduced-transparency:reduce){:root{--glass:linear-gradient(160deg,#4a383040,#1c141859 40%,#1c141873)}}}
+#detail-dialog,.toast,.world-bubble,.computer-window{border:0;color:var(--glass-text);background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.5) brightness(.5);backdrop-filter:blur(8px) saturate(1.5) brightness(.5) var(--lens,);box-shadow:var(--glass-rim),0 24px 60px -12px #000000b3,0 4px 14px #0003}
+#detail-dialog,.computer-window{--ink:var(--glass-text);--hud-ink:var(--glass-text);--muted:var(--glass-soft);--line:var(--glass-line);--paper:var(--glass-inset);scrollbar-color:#ffffff59 transparent}
+/* The glass stays still; only the text scrolls. */
+#detail-dialog{border-radius:30px;overflow:hidden}
+#detail-dialog[open]{display:flex;flex-direction:column}
+#dialog-content{flex:1;min-height:0;overflow:auto;scrollbar-width:thin}
+#detail-dialog::backdrop{background:#120a1438;backdrop-filter:none}
+.dialog-bar{flex:none;padding:14px 16px 14px 26px;background:none;border-bottom:1px solid var(--glass-line)}
+.toast{padding:15px 26px;border-radius:26px;font-size:13px}
+.world-bubble{padding:10px 16px;border-radius:22px}.world-bubble::after,.world-bubble.is-thought::after{display:none}
+.computer-window{border-radius:24px}
+/* Over the sunset picture a plum tint: plain darkening turns its yellow sun green. */
+@supports (backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px)){@media not (prefers-reduced-transparency:reduce){.computer-window{background:#2a1426b8;-webkit-backdrop-filter:blur(8px) saturate(1.3);backdrop-filter:blur(8px) saturate(1.3)}}}
+.is-pinned.computer:has(.computer-window) .computer-close{top:22px;right:26px}
+.computer-contact .button{align-self:center}
+.computer-titlebar{background:none;color:inherit;border-bottom:1px solid var(--glass-line)}
+.dialog-bar button,.computer:has(.computer-window) .computer-close,.computer-back{border:0;background:#ffffff2b;color:var(--glass-text);box-shadow:inset 0 0 0 1px #ffffff47,inset 1px 1px 1px #ffffffa6}
+.dialog-bar button{width:44px;height:44px}.computer-back{height:44px;border-radius:50%}
+/* Inside: thinner glass for the small cards, pills for buttons and tags. */
+:is(#detail-dialog,.computer-window) :is(.dialog-lead,.dialog-meta,.project-label,.role,.source-note,.timeline p,.case-section p,.library-card p,.badge,small){color:var(--glass-soft)}
+:is(#detail-dialog,.computer-window) :is(.skill-group,.library-card,.contact-links a,.drawer,.badge,.computer-contact a,.computer-preview,.computer-repos li,.game-cell,.computer-copy-field){background:var(--glass-inset);border:1px solid var(--glass-line);border-radius:16px;color:inherit}
+:is(#detail-dialog,.computer-window) :is(.button,.tag,.metric-pill,.coming-soon,.computer-urlbar){background:#ffffff26;border:0;border-radius:999px;color:inherit;box-shadow:inset 0 0 0 1px #ffffff47}
+:is(#detail-dialog,.computer-window) .tag{padding:6px 12px}
+:is(#detail-dialog,.computer-window) :is(.case-metric,.tldr){border-radius:16px}
+.computer-pdf{border:0;border-radius:14px}
+:is(#detail-dialog,.computer-window) :focus-visible{outline-color:#8fe3f5}
+#detail-dialog .chess-status[data-tone=right]{color:#b4e8a4}#detail-dialog .chess-status[data-tone=wrong]{color:#ffbfa6}
+/* What stays yellow or paper keeps dark text. */
+:is(#detail-dialog,.computer-window) :is(.button.primary,.case-metric,.badge.unlocked,.tldr,th,.computer-demo,.computer-avatar,.chess-board,[aria-pressed=true],.article-card:hover,.contact-links a:hover,.computer-contact a:hover){--ink:#272820;--hud-ink:#211c16;--muted:#4a4238;--glass-soft:#4a4238;color:#272820}
+:is(#detail-dialog,.computer-window) :is(.button.primary,[aria-pressed=true],.contact-links a:hover,.computer-contact a:hover){background:var(--yellow)}
+:is(#detail-dialog,.computer-window) .badge.unlocked{background:#ffe695}
+@media(max-width:540px){.computer-window{border-radius:0;box-shadow:none}#detail-dialog{border-radius:26px}}
+@media(prefers-reduced-motion:no-preference){#detail-dialog[open]{animation:glass-in .42s cubic-bezier(.2,1.3,.35,1)}}
+@keyframes glass-in{from{opacity:0;transform:scale(.94) translateY(14px)}}
+/* An app grows out of its icon and shrinks back into it (computer.js); the icon's colour covers it while it is small. */
+.computer-window::after{content:'';position:absolute;inset:0;background:var(--tile);opacity:0;pointer-events:none}
+.computer-window.is-leaving{position:absolute;inset:0;pointer-events:none}

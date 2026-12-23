@@ -106,11 +106,37 @@ export function mountComputer({ dialog, screen, onAward, onView, notify }) {
   let clock;
   let openApp = null;
   let reading = false;
+  // The app's window grows out of its icon, and shrinks back into it. In shares of
+  // the screen, because the whole screen may be flying closer at the same time.
+  const iconPlace = id => {
+    const icon = screen.querySelector(`[data-app="${id}"] > span`);
+    if (!icon || matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
+    const from = icon.getBoundingClientRect();
+    const to = screen.getBoundingClientRect();
+    const x = ((from.x + from.width / 2 - to.x) / to.width - 0.5) * 100;
+    const y = ((from.y + from.height / 2 - to.y) / to.height - 0.5) * 100;
+    return { tile: getComputedStyle(icon).backgroundColor, transform: `translate(${x}%, ${y}%) scale(${from.width / to.width}, ${from.height / to.height})` };
+  };
+  const grow = (view, { tile, transform }, leaving = false) => {
+    view.style.setProperty('--tile', tile);
+    const timing = { duration: leaving ? 320 : 480, easing: 'cubic-bezier(.25,.9,.3,1)', ...(leaving && { direction: 'reverse', fill: 'forwards' }) };
+    view.animate([{ opacity: 1 }, { opacity: 0 }], { ...timing, pseudoElement: '::after' });
+    return view.animate([{ transform }, { transform: 'none' }], timing);
+  };
   const tick = () => { const time = screen.querySelector('.computer-clock'); if (time) time.textContent = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }); };
   const showDesktop = focusApp => {
     openApp = null;
     reading = false;
+    const left = focusApp && screen.querySelector('.computer-window');
     screen.innerHTML = renderDesktop();
+    const place = left && iconPlace(focusApp);
+    if (place) {
+      left.querySelector('iframe')?.remove(); // it would load again
+      left.inert = true;
+      left.classList.add('is-leaving');
+      screen.append(left);
+      grow(left, place, true).onfinish = () => left.remove();
+    }
     onView(false);
     tick();
     (screen.querySelector(`[data-app="${focusApp}"]`) || screen.querySelector('[data-app]')).focus();
@@ -118,10 +144,12 @@ export function mountComputer({ dialog, screen, onAward, onView, notify }) {
   const showApp = id => {
     openApp = id;
     reading = false;
+    const place = iconPlace(id); // null when it comes back from an article: nothing grows then
     screen.innerHTML = renderApp(id, { pdfInline: pdfHere() });
+    if (place) grow(screen.querySelector('.computer-window'), place);
     onView(true);
     onAward(APP_AWARDS[id]);
-    screen.querySelector('[data-computer-back]').focus();
+    screen.querySelector('[data-computer-back]').focus({ preventScroll: true });
     const github = screen.querySelector('[data-github]');
     if (github) githubPreview(github.dataset.github).then(html => { if (github.isConnected) github.innerHTML = html || '<p class="dialog-meta">The preview could not load. Use Open in new tab above.</p>'; });
     board = Array(9).fill('');
