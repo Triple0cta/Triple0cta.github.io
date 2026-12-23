@@ -273,3 +273,18 @@ html:has(.page),body:has(.page){height:auto;overflow:auto}.page{max-width:800px;
 /* An app grows out of its icon and shrinks back into it (computer.js); the icon's colour covers it while it is small. */
 .computer-window::after{content:'';position:absolute;inset:0;background:var(--tile);opacity:0;pointer-events:none}
 .computer-window.is-leaving{position:absolute;inset:0;pointer-events:none}
+/* The same glass over the studio: the counters, the round buttons, the quick actions and the hidden discoveries. */
+.hud-card,.hud-round,.hud-dock-btn,.hud-hidden,.world-sound{--hud-ink:var(--glass-text);border:0;color:var(--glass-text);background:var(--glass);-webkit-backdrop-filter:blur(8px) saturate(1.5) brightness(.5);backdrop-filter:blur(8px) saturate(1.5) brightness(.5);box-shadow:var(--glass-rim),0 6px 18px -4px #00000080}
+.hud-card{border-radius:20px}.hud-portrait{border:0;border-radius:15px}
+.hud-dock-btn{border-radius:16px}
+:is(.hud-dock-btn,.hud-round,.world-sound):hover{background:#ffffff33}
+:is(.hud-dock-btn,.hud-round):active{box-shadow:var(--glass-rim)}
+.hud-dock-btn[aria-expanded=true]{color:var(--hud-yellow)}
+.hud-bar,.hud-bar-row .hud-bar{border:0;background:#ffffff38}
+.hud-hidden{border-radius:22px;padding:15px 17px 13px}
+.hud-hidden h3,.hud-hidden-foot{border-color:var(--glass-line)}
+.hud-hidden h3 svg{fill:var(--hud-yellow)}.hud-hidden-foot span,.hud-hidden li b{color:var(--hud-yellow)}
+.hud-hidden ul{scrollbar-width:thin;scrollbar-color:#ffffff59 transparent}
+.hud-hidden li:not(.done){opacity:.9}
+.hud-hidden li.done .hud-check{border-color:var(--hud-yellow);background:var(--hud-yellow);color:#211c16}
+@media(max-width:780px){.hud-card{border-radius:16px}.hud-portrait{border-radius:12px}}
