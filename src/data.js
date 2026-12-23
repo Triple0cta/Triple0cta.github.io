@@ -1,6 +1,6 @@
 // The public address, for example 'https://khalil.example'. Empty until the site is online:
 // the build then leaves out the site map, canonical link and share picture.
-export const siteUrl = 'https://triple0cta.github.io';
+export const siteUrl = 'https://tripleocta.dpdns.org';
 export const cvUrl = './Khalil%20Al%20Zumot%20CV-2026_compressed.pdf';
 // Khalil's own profiles; demo: true marks a placeholder link.
 export const links = {

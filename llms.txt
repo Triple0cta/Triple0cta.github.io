@@ -9,7 +9,7 @@ I connect people, processes, and technology to make work work better. With over 
 - Email: kzumot.7@gmail.com
 - GitHub: https://github.com/Triple0cta
 - LinkedIn: https://www.linkedin.com/in/khalilzumot
-- Website: https://triple0cta.github.io/
+- Website: https://tripleocta.dpdns.org/
 
 ## Experience
 
@@ -23,39 +23,39 @@ I connect people, processes, and technology to make work work better. With over 
 
 ### Taking the founder out of the middle (PERFORMANCE MARKETING AGENCY)
 
-A 60 person agency ran on its founder. See how his share of operating decisions went from 70% to 20% in 16 months. Full story: https://triple0cta.github.io/work/founder-dependency/
+A 60 person agency ran on its founder. See how his share of operating decisions went from 70% to 20% in 16 months. Full story: https://tripleocta.dpdns.org/work/founder-dependency/
 
 ### Finding out which work makes money (PERFORMANCE MARKETING AGENCY)
 
-This agency was busy but its margins were thin. See how tracking LER and utilization by department cut indirect costs by 30%. Full story: https://triple0cta.github.io/work/labor-efficiency/
+This agency was busy but its margins were thin. See how tracking LER and utilization by department cut indirect costs by 30%. Full story: https://tripleocta.dpdns.org/work/labor-efficiency/
 
 ### One version of the numbers (PERFORMANCE MARKETING AGENCY)
 
-Every department had its own process and reports. See how shared SOPs, KPIs and one live dashboard got 80 to 90% of OKRs met. Full story: https://triple0cta.github.io/work/one-version-of-the-numbers/
+Every department had its own process and reports. See how shared SOPs, KPIs and one live dashboard got 80 to 90% of OKRs met. Full story: https://tripleocta.dpdns.org/work/one-version-of-the-numbers/
 
 ### Launching a consumer app (CONSUMER VIDEO APP)
 
-How a new video app reached about 90,000 daily users and grew revenue 87% within six months of launch. Full story: https://triple0cta.github.io/work/app-launch/
+How a new video app reached about 90,000 daily users and grew revenue 87% within six months of launch. Full story: https://tripleocta.dpdns.org/work/app-launch/
 
 ### Growing orders without leaning on ads (REGIONAL ECOMMERCE BUSINESS)
 
-How running six marketing channels as one mix grew organic orders by 30% for a regional ecommerce business. Full story: https://triple0cta.github.io/work/organic-orders/
+How running six marketing channels as one mix grew organic orders by 30% for a regional ecommerce business. Full story: https://tripleocta.dpdns.org/work/organic-orders/
 
 ### Getting stock to move (REGIONAL ECOMMERCE BUSINESS)
 
-How better forecasting and a reworked assortment lifted inventory turnover from 60% to 80% for a regional ecommerce business. Full story: https://triple0cta.github.io/work/inventory-turnover/
+How better forecasting and a reworked assortment lifted inventory turnover from 60% to 80% for a regional ecommerce business. Full story: https://tripleocta.dpdns.org/work/inventory-turnover/
 
 ### Building a catalog people can find (LARGE ONLINE MARKETPLACE)
 
-How a team of departments and freelancers listed about 1 million products in 6 months and improved search rankings. Full story: https://triple0cta.github.io/work/product-catalog/
+How a team of departments and freelancers listed about 1 million products in 6 months and improved search rankings. Full story: https://tripleocta.dpdns.org/work/product-catalog/
 
 ### Keeping the team through the growth (TEAM BEHIND A CONSUMER VIDEO APP)
 
-How recognition, clearer communication and simpler workflows improved staff retention by as much as 70% during fast growth. Full story: https://triple0cta.github.io/work/staff-retention/
+How recognition, clearer communication and simpler workflows improved staff retention by as much as 70% during fast growth. Full story: https://tripleocta.dpdns.org/work/staff-retention/
 
 ### Payroll across several countries (DIGITAL AGENCIES)
 
-How one team ran payroll for staff in Europe, Latin America and the Middle East, each with its own tax rules and deadlines. Full story: https://triple0cta.github.io/work/multi-country-payroll/
+How one team ran payroll for staff in Europe, Latin America and the Middle East, each with its own tax rules and deadlines. Full story: https://tripleocta.dpdns.org/work/multi-country-payroll/
 
 ### Connecting the moving parts. (ADKINGS AGENCY)
 
@@ -71,7 +71,7 @@ Improve acquisition quality, forecasting, and inventory efficiency. Coordinated 
 
 ## Articles
 
-- [Labor Efficiency Ratio: the number to check before you hire](https://triple0cta.github.io/blog/labor-efficiency-ratio/): What the Labor Efficiency Ratio is, how to calculate it with a simple example, and how to use it to decide when your agency should hire.
+- [Labor Efficiency Ratio: the number to check before you hire](https://tripleocta.dpdns.org/blog/labor-efficiency-ratio/): What the Labor Efficiency Ratio is, how to calculate it with a simple example, and how to use it to decide when your agency should hire.
 
 ## Skills
 
