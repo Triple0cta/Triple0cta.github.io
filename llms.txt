@@ -21,6 +21,42 @@ I connect people, processes, and technology to make work work better. With over 
 
 ## Case studies
 
+### Taking the founder out of the middle (PERFORMANCE MARKETING AGENCY)
+
+A 60 person agency ran on its founder. See how his share of operating decisions went from 70% to 20% in 16 months. Full story: https://triple0cta.github.io/work/founder-dependency/
+
+### Finding out which work makes money (PERFORMANCE MARKETING AGENCY)
+
+This agency was busy but its margins were thin. See how tracking LER and utilization by department cut indirect costs by 30%. Full story: https://triple0cta.github.io/work/labor-efficiency/
+
+### One version of the numbers (PERFORMANCE MARKETING AGENCY)
+
+Every department had its own process and reports. See how shared SOPs, KPIs and one live dashboard got 80 to 90% of OKRs met. Full story: https://triple0cta.github.io/work/one-version-of-the-numbers/
+
+### Launching a consumer app (CONSUMER VIDEO APP)
+
+How a new video app reached about 90,000 daily users and grew revenue 87% within six months of launch. Full story: https://triple0cta.github.io/work/app-launch/
+
+### Growing orders without leaning on ads (REGIONAL ECOMMERCE BUSINESS)
+
+How running six marketing channels as one mix grew organic orders by 30% for a regional ecommerce business. Full story: https://triple0cta.github.io/work/organic-orders/
+
+### Getting stock to move (REGIONAL ECOMMERCE BUSINESS)
+
+How better forecasting and a reworked assortment lifted inventory turnover from 60% to 80% for a regional ecommerce business. Full story: https://triple0cta.github.io/work/inventory-turnover/
+
+### Building a catalog people can find (LARGE ONLINE MARKETPLACE)
+
+How a team of departments and freelancers listed about 1 million products in 6 months and improved search rankings. Full story: https://triple0cta.github.io/work/product-catalog/
+
+### Keeping the team through the growth (TEAM BEHIND A CONSUMER VIDEO APP)
+
+How recognition, clearer communication and simpler workflows improved staff retention by as much as 70% during fast growth. Full story: https://triple0cta.github.io/work/staff-retention/
+
+### Payroll across several countries (DIGITAL AGENCIES)
+
+How one team ran payroll for staff in Europe, Latin America and the Middle East, each with its own tax rules and deadlines. Full story: https://triple0cta.github.io/work/multi-country-payroll/
+
 ### Connecting the moving parts. (ADKINGS AGENCY)
 
 Improve visibility, coordination, and efficiency across company operations. Connected administration and finance through APIs, created an operations dashboard, standardized departmental processes, and tracked workload and utilization. The CV reports a 30% reduction in indirect costs, a 90% effective rate for automation and scorecard reporting, and 80–90% OKR achievement.
@@ -32,6 +68,10 @@ Build sustainable revenue and measure performance for LINE LIVE. Diversified rev
 ### Making commerce click. (MIDDLE EAST INTERNET GROUP)
 
 Improve acquisition quality, forecasting, and inventory efficiency. Coordinated PPC, SEO, affiliates, email, and social channels. Analyzed market data, monitored demand, and built an integrated inventory system. The CV reports 92% forecasting accuracy, 30% growth in organic orders, and an increase in inventory turnover from 60% to 80%.
+
+## Articles
+
+- [Labor Efficiency Ratio: the number to check before you hire](https://triple0cta.github.io/blog/labor-efficiency-ratio/): What the Labor Efficiency Ratio is, how to calculate it with a simple example, and how to use it to decide when your agency should hire.
 
 ## Skills
 
